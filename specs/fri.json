@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-04",
+  "slug": "smart-handover",
+  "kicker": "Nexus · AI plus your people",
+  "headline": "Nexus handles the routine. *Your team handles the relationship.*",
+  "body": "When a customer needs a person, Nexus hands the chat to the right staff member with the full conversation in front of them.",
+  "chips": ["Answers from your FAQs", "Handover to staff", "Full chat history", "Your own WhatsApp number"],
+  "chat": {
+    "name": "Ridgeway Wholesale",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {"side": "in", "text": "We'd like to discuss a supply agreement for our 12 stores.", "time": "10:15"},
+      {"side": "out", "text": "Thanks, Naledi. That's one for our accounts team, so I'm handing you to Thandi now. She can see this whole chat.", "time": "10:15"},
+      {"side": "out", "text": "Hi Naledi, Thandi here. Happy to help. When suits you for a quick call?", "time": "10:17",
+       "card": {"title": "Handed over to Thandi M.", "lines": ["Accounts team · full chat history shared"]}},
+      {"side": "in", "text": "Tomorrow at 10 works.", "time": "10:18"}
+    ]
+  }
+}

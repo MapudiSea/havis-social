@@ -17,6 +17,11 @@ Spec fields:
   bubbles   2-3 chat bubbles: [["in", "customer text"], ["out", "Nexus reply"]]  (English)
   points    2-4 short benefit lines, <= 5 words each
   close     optional closing line for the end card (default "Your business, answering on WhatsApp 24/7.")
+  chat      optional, replaces bubbles with a realistic WhatsApp phone screen (typing dots, times, ticks):
+            {"name": "Fibre Support", "sub": "Nexus assistant · online",
+             "messages": [{"side": "in"|"out", "text": "...", "time": "07:42",
+                           "card": {"title": "...", "lines": ["..."], "button": "..."}}]}
+            (up to 5 messages; the chat scene lengthens to fit)
 
 Scenes: hook (navy) -> chat (white) -> points (blue) -> end card with logo and sign-up link.
 """
@@ -203,7 +208,143 @@ class Video:
             d.text((self.W / 2, by + 120), 'sales@havis.co.za', font=F('Inter-SemiBold', 36), fill=mix(BRIGHT, NAVY, q3), anchor='mm')
         return im
 
+    def scenes(self):
+        sc = list(SCENES)
+        if self.s.get('chat'):
+            n = len(self.s['chat'].get('messages', [])[:5])
+            sc[1] = ('chat', round(0.6 + 1.5 * n + 1.0, 2))
+        return sc
+
+    def msg_layout(self, d, m, inner):
+        f = F('Inter-Medium', self.fs(self.cf))
+        maxw = inner * 0.78
+        lines = wrap(d, m['text'], f, maxw - 2 * self.pad)
+        w = max(d.textlength(l, font=f) for l in lines) + 2 * self.pad
+        h = len(lines) * f.size * 1.3 + self.pad * 0.8 + self.fs(self.cf * 0.7) + 8
+        card = m.get('card')
+        ch = 0
+        if card:
+            ft, fl = F('Inter-Bold', self.fs(self.cf * 0.95)), F('Inter-Medium', self.fs(self.cf * 0.8))
+            ch = ft.size * 1.4 + len(card.get('lines', [])) * fl.size * 1.35 + self.pad * 0.8
+            if card.get('button'):
+                ch += self.fs(self.cf * 2.0)
+            w = max(w, maxw)
+            h += ch + self.pad * 0.4
+        return lines, w, h, ch
+
+    def draw_msg(self, d, m, x0, y, w, h, ch, lines, p, bg):
+        out = m.get('side') == 'out'
+        fill = (255, 255, 255) if out else (217, 253, 211)
+        r = self.fs(22)
+        d.rounded_rectangle((x0, y, x0 + w, y + h), r, fill=mix(fill, bg, p))
+        f = F('Inter-Medium', self.fs(self.cf))
+        ty = y + self.pad * 0.55
+        card = m.get('card')
+        if card:
+            cx0, cx1 = x0 + self.pad * 0.5, x0 + w - self.pad * 0.5
+            d.rounded_rectangle((cx0, ty, cx1, ty + ch), self.fs(14), fill=mix(TINT, bg, p))
+            d.rectangle((cx0, ty, cx0 + 7, ty + ch), fill=mix(DEEP, bg, p))
+            ft, fl = F('Inter-Bold', self.fs(self.cf * 0.95)), F('Inter-Medium', self.fs(self.cf * 0.8))
+            cy = ty + self.pad * 0.4
+            d.text((cx0 + 26, cy), card.get('title', ''), font=ft, fill=mix(NAVY, bg, p))
+            cy += ft.size * 1.4
+            for ln in card.get('lines', []):
+                d.text((cx0 + 26, cy), ln, font=fl, fill=mix((59, 74, 82), bg, p))
+                cy += fl.size * 1.35
+            if card.get('button'):
+                bh = self.fs(self.cf * 1.6)
+                d.rounded_rectangle((cx0 + 26, cy + 6, cx1 - 20, cy + 6 + bh), self.fs(12), fill=mix(DEEP, bg, p))
+                d.text(((cx0 + cx1) / 2, cy + 6 + bh / 2), card['button'], font=F('Inter-Bold', self.fs(self.cf * 0.85)),
+                       fill=mix(WHITE, DEEP, p), anchor='mm')
+            ty += ch + self.pad * 0.4
+        for l in lines:
+            d.text((x0 + self.pad, ty), l, font=f, fill=mix((17, 27, 33), bg, p))
+            ty += f.size * 1.3
+        ft = F('Inter-Medium', self.fs(self.cf * 0.62))
+        tm = m.get('time', '') + ('' if out else '  ✓✓')
+        d.text((x0 + w - self.pad * 0.6, y + h - self.pad * 0.35), tm, font=ft,
+               fill=mix((102, 119, 129) if out else (83, 189, 235), bg, p), anchor='rd')
+
+    def phone_chat(self, t):
+        bg = TINT
+        im = Image.new('RGB', (self.W, self.H), bg)
+        d = ImageDraw.Draw(im)
+        tall = self.H > self.W
+        pw = int(self.W * (0.78 if tall else 0.62))
+        ph = int(self.H * (0.80 if tall else 0.90))
+        px, py = (self.W - pw) // 2, int(self.H * (0.12 if tall else 0.05))
+        self.cf, self.pad = (34 if tall else 27), self.fs(30 if tall else 23)
+        if tall:
+            ft = F('InterDisplay-Bold', self.fs(60))
+            d.text((self.W / 2, py * 0.55), self.s.get('chat_title', 'Live on WhatsApp'), font=ft, fill=NAVY, anchor='mm')
+        bez = int(pw * 0.03)
+        d.rounded_rectangle((px, py, px + pw, py + ph), int(pw * 0.12), fill=(11, 20, 24))
+        sx0, sy0, sx1, sy1 = px + bez, py + bez, px + pw - bez, py + ph - bez
+        d.rounded_rectangle((sx0, sy0, sx1, sy1), int(pw * 0.10), fill=(239, 231, 222))
+        hh = int((sy1 - sy0) * (0.12 if tall else 0.15))
+        d.rounded_rectangle((sx0, sy0, sx1, sy0 + hh + 40), int(pw * 0.10), fill=NAVY)
+        d.rectangle((sx0, sy0 + hh, sx1, sy0 + hh + 40), fill=(239, 231, 222))
+        d.rounded_rectangle(((sx0 + sx1) / 2 - pw * 0.12, sy0 + 14, (sx0 + sx1) / 2 + pw * 0.12, sy0 + 14 + pw * 0.05), 99, fill=(11, 20, 24))
+        chat = self.s['chat']
+        ar = int(hh * 0.27)
+        ax, ay = sx0 + int(pw * 0.11), sy0 + int(hh * 0.66)
+        d.ellipse((ax - ar, ay - ar, ax + ar, ay + ar), fill=BRIGHT)
+        ini = ''.join(w[0] for w in chat.get('name', 'YB').split()[:2]).upper()
+        d.text((ax, ay), ini, font=F('Inter-Bold', int(ar * 0.8)), fill=NAVY, anchor='mm')
+        d.text((ax + ar + 22, ay - 6), chat.get('name', 'Your business'), font=F('Inter-Bold', self.fs(self.cf * 1.0)), fill=WHITE, anchor='ls')
+        d.text((ax + ar + 22, ay + 8), chat.get('sub', 'Nexus assistant · online'), font=F('Inter-Medium', self.fs(self.cf * 0.7)), fill=(185, 230, 245), anchor='lt')
+        # input bar
+        ib = self.fs(self.cf * 2.0)
+        d.rounded_rectangle((sx0 + 20, sy1 - ib - 24, sx1 - 20, sy1 - 24), 99, fill=WHITE)
+        d.text((sx0 + 50, sy1 - 24 - ib / 2), 'Message', font=F('Inter-Medium', self.fs(self.cf * 0.85)), fill=(134, 150, 160), anchor='lm')
+        # messages, bottom aligned
+        inner = sx1 - sx0 - 40
+        msgs = chat.get('messages', [])[:5]
+        top, bottom = sy0 + hh + 50, sy1 - ib - 50
+        starts = []
+        tt = 0.6
+        for m in msgs:
+            typing = m.get('side') == 'out'
+            starts.append((tt, typing))
+            tt += 1.5
+        shown, typing_now = [], False
+        for m, (st, typ) in zip(msgs, starts):
+            if typ and st <= t < st + 0.7:
+                typing_now = True
+                break
+            appear = st + (0.7 if typ else 0)
+            if t >= appear:
+                shown.append((m, prog(t, appear, 0.3)))
+        layouts = [(m, p) + self.msg_layout(d, m, inner) for m, p in shown]
+        layer = im.copy()
+        d = ImageDraw.Draw(layer)
+        y = bottom
+        if typing_now:
+            th = self.fs(self.cf * 2.0)
+            y -= th
+            d.rounded_rectangle((sx0 + 20, y, sx0 + 20 + self.fs(self.cf * 3.4), y + th), self.fs(22), fill=WHITE)
+            for i in range(3):
+                ph_ = (t * 4 + i * 0.6) % 2
+                rr = self.fs(self.cf * 0.18)
+                cx = sx0 + 20 + self.fs(self.cf * (0.95 + i * 0.75))
+                cy = y + th / 2 - (6 if ph_ < 1 else 0)
+                d.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), fill=(134, 150, 160))
+            y -= 18
+        for m, p, lines, w, h, ch in reversed(layouts):
+            y -= h
+            if y + h < top:
+                break
+            dy = (1 - p) * 30
+            x0 = sx0 + 20 if m.get('side') == 'out' else sx1 - 20 - w
+            self.draw_msg(d, m, x0, y + dy, w, h, ch, lines, p, (239, 231, 222))
+            y -= 18
+        box = (sx0, sy0 + hh + 20, sx1, bottom + 10)
+        im.paste(layer.crop(box), box[:2])
+        return im
+
     def frame(self, scene, t):
+        if scene == 'chat' and self.s.get('chat'):
+            return self.phone_chat(t)
         return getattr(self, scene)(t)
 
     def render(self, out):
@@ -212,7 +353,7 @@ class Video:
                                '-s', f'{self.W}x{self.H}', '-r', str(FPS), '-i', '-',
                                '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
                                '-movflags', '+faststart', str(tmp)], stdin=subprocess.PIPE)
-        for scene, dur in SCENES:
+        for scene, dur in self.scenes():
             for k in range(int(round(dur * FPS))):
                 ff.stdin.write(self.frame(scene, k / FPS).tobytes())
         ff.stdin.close()
@@ -226,7 +367,7 @@ def main():
     base = f"{spec['date']}-{spec['slug']}"
     sq, vt = Video(spec, 1080, 1080), Video(spec, 1080, 1920)
     if '--check' in sys.argv:
-        shots = [(sq, s, d - 0.05) for s, d in SCENES] + [(vt, s, d - 0.05) for s, d in SCENES]
+        shots = [(sq, s, d - 0.05) for s, d in sq.scenes()] + [(vt, s, d - 0.05) for s, d in vt.scenes()]
         tiles = [v.frame(s, t).resize((v.W // 3, v.H // 3)) for v, s, t in shots]
         sheet = Image.new('RGB', (4 * 360 + 30, 360 + 640 + 10), (128, 128, 128))
         for i, im in enumerate(tiles):

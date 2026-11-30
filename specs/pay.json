@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-30",
+  "slug": "payments-in-chat-v2",
+  "kicker": "Nexus · Payments on WhatsApp",
+  "headline": "Your invoice, paid *before the chat ends.*",
+  "body": "Customers check what they owe, pay by secure Paystack link and get the receipt in the same WhatsApp chat.",
+  "chips": ["Secure Paystack links", "Invoices update automatically", "Receipts on WhatsApp", "Double payments flagged"],
+  "chat": {
+    "name": "Ridgeview Estates",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {"side": "in", "text": "Hi, what's outstanding on my account for unit 14B?", "time": "08:12"},
+      {"side": "out", "text": "Hi Thabo. You have one open invoice for unit 14B. You can pay it securely here:", "time": "08:12",
+       "card": {"title": "Invoice INV-30418", "lines": ["Levy, December", "Due 5 Dec"], "button": "Pay securely with Paystack"}},
+      {"side": "in", "text": "Done, just paid.", "time": "08:14"},
+      {"side": "out", "text": "Payment received, thank you. Your receipt is attached and the invoice is marked paid.", "time": "08:14"}
+    ]
+  }
+}

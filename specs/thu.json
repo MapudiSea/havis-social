@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "slug": "connected-billing",
+  "hook": "Your customer asks about their bill.",
+  "headline": "Nexus answers from *their actual account.*",
+  "chat_title": "Connected to your billing system",
+  "chat": {
+    "name": "Vela Fibre",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {"side": "in", "text": "Hi, why is my November invoice different from October?", "time": "09:03"},
+      {"side": "out", "text": "Hi Lerato. I checked your account. November includes a once-off router replacement on 12 Nov.", "time": "09:03",
+       "card": {"title": "Account 7702-114", "lines": ["Invoice INV-88231 · November", "Line added: router replacement"], "button": "View itemised invoice"}},
+      {"side": "in", "text": "Ah, that makes sense. Thanks!", "time": "09:04"},
+      {"side": "out", "text": "Pleasure. Anything else on your account I can help with?", "time": "09:04"}
+    ]
+  },
+  "points": ["Links to billing and CRM", "Answers from live accounts", "Fewer calls to your agents"],
+  "close": "Built for telcos, ISPs and enterprise teams."
+}

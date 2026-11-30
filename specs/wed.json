@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "slug": "sla-support",
+  "kicker": "Nexus · For ISPs and telecoms",
+  "headline": "Every fault logged. Every SLA tracked. *Before it's breached.*",
+  "body": "Nexus checks known outages, logs a prioritised ticket with its SLA deadline and keeps the customer updated on WhatsApp.",
+  "chips": ["Outage checks", "Priority and SLA on every ticket", "Proactive updates", "1–5 rating at close"],
+  "chat": {
+    "name": "Vela Fibre Support",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {"side": "in", "text": "My fibre has been down since 7am. I work from home.", "time": "07:41"},
+      {"side": "out", "text": "Sorry about that, Sipho. There's a known outage in your area and I've linked your line to it.", "time": "07:41",
+       "card": {"title": "Ticket INC-20417", "lines": ["Priority P2 · Fibre outage", "SLA: restore by 13:00"]}},
+      {"side": "out", "text": "Update: your line is back up. Can you confirm it's working?", "time": "11:58"},
+      {"side": "in", "text": "Yes, all good now. Thanks!", "time": "12:01"}
+    ]
+  }
+}

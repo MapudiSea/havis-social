@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-05",
+  "slug": "delivery-claims",
+  "hook": "A delivery arrives damaged.",
+  "headline": "The claim is logged *before they hang up.*",
+  "chat_title": "Claims on WhatsApp",
+  "chat": {
+    "name": "Ridgeway Wholesale",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {"side": "in", "text": "Order RW-55102 arrived with 3 cases damaged.", "time": "14:22"},
+      {"side": "out", "text": "Sorry to hear that, Johan. Please send a photo of the damaged cases.", "time": "14:22"},
+      {"side": "in", "text": "Photo sent.", "time": "14:24"},
+      {"side": "out", "text": "Thanks. Your claim is logged and our team will be in touch.", "time": "14:24",
+       "card": {"title": "Claim CLM-7731", "lines": ["Order RW-55102 · 3 cases damaged", "Status: logged, team notified"]}}
+    ]
+  },
+  "points": ["Claim numbers straight away", "Track by order or waybill", "Daily late-delivery list"],
+  "close": "Built for wholesalers, retailers and couriers."
+}
