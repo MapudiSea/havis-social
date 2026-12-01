@@ -12,3 +12,7 @@
 | 2026-12-03 (pre-made) | Connects to your systems (video) | Nexus answers from their actual account. | LinkedIn 6b0dd405062c171fc0ad0a8f, Instagram reel 6b0dd409c28125b0ae90d3ac, story 6b0dd40b062c171fc0ad0d0b (drafts) |
 | 2026-12-04 (pre-made) | Handover to your team | Nexus handles the routine. Your team handles the relationship. | LinkedIn 6b0dd40fbc4a143a84a4c5fa, Instagram 6b0dd413b616c948fb2265e8, story 6b0dd416fc91ebcfead93ae8 (drafts) |
 | 2026-12-05 (pre-made) | Deliveries and claims (video) | The claim is logged before they hang up. | LinkedIn 6b0dd41a94bdb4cca7a4aac3, Instagram reel 6b0dd41dbc4a143a84a4ca24, story 6b0dd41ffc91ebcfead93dc0 (drafts) |
+| 2026-12-01 (Recruit) | Nexus Recruit shortlist | 200 CVs in. A ranked shortlist in minutes. | LinkedIn 6b0f29e8bda41dabf8b5559b, Instagram 6b0f29ecafe7d4ff7a88d177, story 6b0f29efafe7d4ff7a88d217 (drafts) |
+| 2026-12-01 (Recruit video) | Nexus Recruit (video) | 200 CVs for one role? Get a ranked shortlist in minutes. | LinkedIn 6b0f29f3bda41dabf8b55a36, reel 6b0f29f783a0f5cd3edfc1a8, story 6b0f29f946f31e069e630f54 (drafts) |
+| 2026-12-01 (Careers) | Nexus Careers pilot | A job coach on WhatsApp for every one of your students. | LinkedIn 6b0f29fe46f31e069e63158a, Instagram 6b0f2a0283a0f5cd3edfca21, story 6b0f2a05afe7d4ff7a88dddd (drafts) |
+| 2026-12-01 (Careers video) | Nexus Careers pilot (video) | Most students never visit the career office. All of them are on WhatsApp. | LinkedIn 6b0f2a0946f31e069e632047, reel 6b0f2a0cafe7d4ff7a88e1c4, story 6b0f2a0e46f31e069e632457 (drafts) |
