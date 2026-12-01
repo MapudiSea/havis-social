@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "slug": "nexus-careers-pilot",
+  "kicker": "Nexus Careers · Pilot for institutions",
+  "headline": "A job coach on WhatsApp for *every one of your students.*",
+  "body": "Matched jobs every weekday morning, in seven South African languages, with a cover note on request. You get monthly outcome reports.",
+  "chips": [
+    "Daily job matches",
+    "Seven languages",
+    "Cover notes on request",
+    "Monthly outcome reports"
+  ],
+  "chat": {
+    "name": "Nexus Careers",
+    "sub": "Your job matches · online",
+    "messages": [
+      {
+        "side": "out",
+        "text": "Good morning Lindiwe. Here are today's jobs that match your CV:\n1. Junior Data Analyst, Midrand\n2. Graduate Trainee, Finance, Pretoria\n3. Remote Data Assistant",
+        "time": "07:00"
+      },
+      {
+        "side": "in",
+        "text": "APPLY 1",
+        "time": "07:12"
+      },
+      {
+        "side": "out",
+        "text": "Here's a cover note for Junior Data Analyst, plus three tips for your application.",
+        "time": "07:12",
+        "card": {
+          "title": "Cover note ready",
+          "lines": [
+            "Junior Data Analyst · Midrand",
+            "3 tips to tailor your CV"
+          ]
+        }
+      }
+    ]
+  },
+  "cta": {
+    "label": "Book a pilot:",
+    "link": "havis.co.za · Joel Seabela, Founder",
+    "email": ""
+  }
+}

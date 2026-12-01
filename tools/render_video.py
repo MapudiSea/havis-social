@@ -16,6 +16,8 @@ Spec fields:
   headline  answer line, <= 8 words; wrap the highlighted words in *asterisks*
   bubbles   2-3 chat bubbles: [["in", "customer text"], ["out", "Nexus reply"]]  (English)
   points    2-4 short benefit lines, <= 5 words each
+  cta       optional {"link": "...", "email": ""} for the end card (email "" hides it)
+  end_title optional big word on the end card (default "Nexus")
   close     optional closing line for the end card (default "Your business, answering on WhatsApp 24/7.")
   chat      optional, replaces bubbles with a realistic WhatsApp phone screen (typing dots, times, ticks):
             {"name": "Fibre Support", "sub": "Nexus assistant · online",
@@ -193,7 +195,7 @@ class Video:
         y = top + lg.height + int(self.H * 0.05)
         q1 = prog(t, 0.7)
         f1 = F('InterDisplay-Bold', self.fs(110))
-        d.text((self.W / 2, y + (1 - q1) * 30), 'Nexus', font=f1, fill=mix(NAVY, bg, q1), anchor='ma')
+        d.text((self.W / 2, y + (1 - q1) * 30), self.s.get('end_title', 'Nexus'), font=f1, fill=mix(NAVY, bg, q1), anchor='ma')
         y += f1.size * 1.25
         q2 = prog(t, 1.0)
         f2 = F('Inter-Medium', self.fs(40))
@@ -204,8 +206,14 @@ class Video:
         if q3 > 0:
             by = y + 60 + (1 - q3) * 30
             d.rounded_rectangle((self.m, by, self.W - self.m, by + 170), 28, fill=mix(NAVY, bg, q3))
-            d.text((self.W / 2, by + 58), SIGNUP, font=F('Inter-Bold', 40), fill=mix(WHITE, NAVY, q3), anchor='mm')
-            d.text((self.W / 2, by + 120), 'sales@havis.co.za', font=F('Inter-SemiBold', 36), fill=mix(BRIGHT, NAVY, q3), anchor='mm')
+            c = self.s.get('cta') or {}
+            link, email = c.get('link', SIGNUP), c.get('email', 'sales@havis.co.za')
+            fl = F('Inter-Bold', 40)
+            while d.textlength(link, font=fl) > self.W - 2 * self.m - 40 and fl.size > 24:
+                fl = F('Inter-Bold', fl.size - 2)
+            d.text((self.W / 2, by + (58 if email else 85)), link, font=fl, fill=mix(WHITE, NAVY, q3), anchor='mm')
+            if email:
+                d.text((self.W / 2, by + 120), email, font=F('Inter-SemiBold', 36), fill=mix(BRIGHT, NAVY, q3), anchor='mm')
         return im
 
     def scenes(self):
@@ -213,12 +221,14 @@ class Video:
         if self.s.get('chat'):
             n = len(self.s['chat'].get('messages', [])[:5])
             sc[1] = ('chat', round(0.6 + 1.5 * n + 1.0, 2))
+        elif self.s.get('shortlist'):
+            sc[1] = ('chat', 6.6)
         return sc
 
     def msg_layout(self, d, m, inner):
         f = F('Inter-Medium', self.fs(self.cf))
         maxw = inner * 0.78
-        lines = wrap(d, m['text'], f, maxw - 2 * self.pad)
+        lines = [l for part in m['text'].split('\n') for l in wrap(d, part, f, maxw - 2 * self.pad)]
         w = max(d.textlength(l, font=f) for l in lines) + 2 * self.pad
         h = len(lines) * f.size * 1.3 + self.pad * 0.8 + self.fs(self.cf * 0.7) + 8
         card = m.get('card')
@@ -342,7 +352,88 @@ class Video:
         im.paste(layer.crop(box), box[:2])
         return im
 
+    def shortlist_scene(self, t):
+        bg = TINT
+        im = Image.new('RGB', (self.W, self.H), bg)
+        d = ImageDraw.Draw(im)
+        tall = self.H > self.W
+        pw = int(self.W * (0.80 if tall else 0.64))
+        ph = int(self.H * (0.80 if tall else 0.90))
+        px, py = (self.W - pw) // 2, int(self.H * (0.12 if tall else 0.05))
+        u = 36 if tall else 27
+        if tall:
+            d.text((self.W / 2, py * 0.55), self.s.get('chat_title', 'Your shortlist'), font=F('InterDisplay-Bold', self.fs(60)), fill=NAVY, anchor='mm')
+        bez = int(pw * 0.03)
+        d.rounded_rectangle((px, py, px + pw, py + ph), int(pw * 0.12), fill=(11, 20, 24))
+        sx0, sy0, sx1, sy1 = px + bez, py + bez, px + pw - bez, py + ph - bez
+        d.rounded_rectangle((sx0, sy0, sx1, sy1), int(pw * 0.10), fill=WHITE)
+        hh = int((sy1 - sy0) * (0.10 if tall else 0.12))
+        d.rounded_rectangle((sx0, sy0, sx1, sy0 + hh + 40), int(pw * 0.10), fill=NAVY)
+        d.rectangle((sx0, sy0 + hh, sx1, sy0 + hh + 40), fill=WHITE)
+        d.rounded_rectangle(((sx0 + sx1) / 2 - pw * 0.12, sy0 + 14, (sx0 + sx1) / 2 + pw * 0.12, sy0 + 14 + pw * 0.05), 99, fill=(11, 20, 24))
+        d.text((sx0 + 40, sy0 + hh * 0.62), 'Inbox', font=F('Inter-Bold', int(u * 1.1)), fill=WHITE, anchor='lm')
+        sl = self.s['shortlist']
+        y = sy0 + hh + 50
+        p0 = prog(t, 0.2)
+        ar = int(u * 1.3)
+        d.ellipse((sx0 + 30, y, sx0 + 30 + 2 * ar, y + 2 * ar), fill=mix(DEEP, WHITE, p0))
+        ini = ''.join(w[0] for w in sl.get('from', 'NR').split()[:2]).upper()
+        d.text((sx0 + 30 + ar, y + ar), ini, font=F('Inter-Bold', int(u * 0.9)), fill=mix(WHITE, DEEP, p0), anchor='mm')
+        tx = sx0 + 30 + 2 * ar + 20
+        d.text((tx, y + 4), sl.get('from', ''), font=F('Inter-Bold', int(u * 0.85)), fill=mix(NAVY, WHITE, p0))
+        for i, ln in enumerate(wrap(d, sl.get('subject', ''), F('Inter-Medium', int(u * 0.8)), sx1 - tx - 30)[:2]):
+            d.text((tx, y + u * 1.2 + i * u), ln, font=F('Inter-Medium', int(u * 0.8)), fill=mix(INK, WHITE, p0))
+        y += 2 * ar + 30
+        d.text((sx0 + 30, y), sl.get('note', '').upper(), font=F('Inter-Bold', int(u * 0.62)), fill=mix((102, 119, 129), WHITE, p0))
+        y += u + 10
+        fits = {'within': ((223, 245, 227), (30, 122, 58)), 'above': ((253, 236, 214), (163, 90, 0)), 'below': (TINT, DEEP)}
+        for i, r in enumerate(sl.get('rows', [])[:4]):
+            st = 0.9 + i * 0.9
+            p = prog(t, st, 0.35)
+            fw = F('Inter-Medium', int(u * 0.72))
+            why = wrap(d, r.get('why', ''), fw, sx1 - sx0 - 60 - 3.4 * u)[:2]
+            chh = u * 0.9 if r.get('check') else 0
+            h = u * 1.4 + len(why) * u * 0.95 + chh + 24
+            if y + h > sy1 - 120:
+                break
+            if p > 0:
+                dy = (1 - p) * 30
+                x0, x1 = sx0 + 24, sx1 - 24
+                d.rounded_rectangle((x0, y + dy, x1, y + h + dy), 18, outline=mix((227, 232, 235), WHITE, p), width=2, fill=WHITE)
+                cr = int(u * 1.3)
+                cx, cy = x0 + 14 + cr, y + dy + 14 + cr
+                d.ellipse((cx - cr, cy - cr, cx + cr, cy + cr), fill=mix(TINT, WHITE, p), outline=mix(DEEP, WHITE, p), width=max(3, int(u * 0.16)))
+                sc = int(r['score'] * min(1, max(0, (t - st) / 0.8)))
+                d.text((cx, cy - 4), str(sc), font=F('Inter-Bold', int(u * 0.95)), fill=mix(NAVY, WHITE, p), anchor='mm')
+                d.text((cx, cy + u * 0.55), '/100', font=F('Inter-SemiBold', int(u * 0.45)), fill=mix((102, 119, 129), WHITE, p), anchor='mm')
+                tx = x0 + 28 + 2 * cr
+                name = f"{i + 1}. {r['name']}"
+                fn = F('Inter-Bold', int(u * 0.85))
+                d.text((tx, y + dy + 14), name, font=fn, fill=mix((17, 27, 33), WHITE, p))
+                fit = r.get('fit', '')
+                if fit:
+                    fbg, fco = fits.get(fit.split()[0].lower(), fits['within'])
+                    ff = F('Inter-Bold', int(u * 0.58))
+                    fx = tx + d.textlength(name, font=fn) + 12
+                    fwid = d.textlength(fit, font=ff) + 22
+                    d.rounded_rectangle((fx, y + dy + 16, fx + fwid, y + dy + 16 + u * 0.85), 99, fill=mix(fbg, WHITE, p))
+                    d.text((fx + 11, y + dy + 16 + u * 0.42), fit, font=ff, fill=mix(fco, WHITE, p), anchor='lm')
+                ty = y + dy + 14 + u * 1.2
+                for ln in why:
+                    d.text((tx, ty), ln, font=fw, fill=mix((59, 74, 82), WHITE, p))
+                    ty += u * 0.95
+                if r.get('check'):
+                    d.text((tx, ty), 'Check: ' + r['check'], font=F('Inter-SemiBold', int(u * 0.68)), fill=mix(DEEP, WHITE, p))
+            y += h + 14
+        ib = int(u * 2.0)
+        pb = prog(t, 0.9 + 4 * 0.9)
+        d.rounded_rectangle((sx0 + 20, sy1 - ib - 24, sx1 - 20, sy1 - 24), 99, fill=mix(DEEP, WHITE, pb) if pb > 0 else (245, 247, 248))
+        d.text(((sx0 + sx1) / 2, sy1 - 24 - ib / 2), 'Draft outreach ready  ›', font=F('Inter-Bold', int(u * 0.85)), fill=mix(WHITE, DEEP, pb) if pb > 0 else (134, 150, 160), anchor='mm')
+        return im
+
     def frame(self, scene, t):
+        if scene == 'chat' and self.s.get('shortlist'):
+            return self.shortlist_scene(t)
         if scene == 'chat' and self.s.get('chat'):
             return self.phone_chat(t)
         return getattr(self, scene)(t)

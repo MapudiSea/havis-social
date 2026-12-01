@@ -19,6 +19,11 @@ Spec fields:
              "messages": [{"side": "in"|"out", "text": "...", "time": "07:42",
                            "card": {"title": "...", "lines": ["..."], "button": "..."}}]}
             (card and button optional; at most 4 messages)
+  cta       optional footer: {"label": "Sign up:", "link": "havisnexus.havis.co.za/form/nexus-recruit-signup", "email": ""}
+            (email "" hides it; default is the Nexus sign-up link and sales@havis.co.za)
+  shortlist optional, instead of chat: a phone showing a Nexus Recruit shortlist email:
+            {"from": "Acme Talent via Nexus Recruit", "subject": "...", "note": "30 CVs read · 4 shown",
+             "rows": [{"name": "...", "score": 91, "fit": "Within range", "why": "...", "check": "..."}]}
 """
 import html, json, re, subprocess, sys, tempfile
 from pathlib import Path
@@ -60,6 +65,27 @@ def phone(chat, u):
 <div class="inp"><span>Message</span><span class="mic">●</span></div></div></div>'''
 
 
+def phone_mail(sl, u):
+    """Phone screen showing a Nexus Recruit shortlist email."""
+    fitcls = {'within': 'fw', 'above': 'fa', 'below': 'fb'}
+    rows = []
+    for i, r in enumerate(sl.get('rows', [])[:4], 1):
+        fc = fitcls.get(r.get('fit', '').split()[0].lower(), 'fw')
+        chk = f'<div class="ck">Check: {html.escape(r["check"])}</div>' if r.get('check') else ''
+        rows.append(f'''<div class="sr"><div class="sc">{int(r["score"])}<span>/100</span></div><div class="sd">
+<div class="sn">{i}. {html.escape(r["name"])} <span class="fit {fc}">{html.escape(r.get("fit", ""))}</span></div>
+<div class="sw">{html.escape(r.get("why", ""))}</div>{chk}</div></div>''')
+    frm = html.escape(sl.get('from', 'Your company via Nexus Recruit'))
+    ini = ''.join(w[0] for w in sl.get('from', 'NR').split()[:2]).upper()
+    return f'''<div class="ph" style="--u:{u}px"><div class="scr ml">
+<div class="bar"><span>9:41</span><span class="nt"></span><span>5G ▮▮▮</span></div>
+<div class="hd"><span class="bk">‹</span><div><div class="nm">Inbox</div><div class="sb">1 new shortlist</div></div></div>
+<div class="mh"><span class="av">{ini}</span><div><div class="mf">{frm}</div><div class="ms">{html.escape(sl.get("subject", ""))}</div></div></div>
+<div class="mnote">{html.escape(sl.get("note", ""))}</div>
+<div class="body mb">{''.join(rows)}</div>
+<div class="inp"><span>Draft outreach ready</span><span class="mic">›</span></div></div></div>'''
+
+
 PHONE_CSS = '''
 .ph {{ background: #0b1418; border-radius: calc(var(--u)*3.2); padding: calc(var(--u)*0.55); box-shadow: 0 calc(var(--u)*1.6) calc(var(--u)*4) rgba(7,51,64,.35); display: flex; }}
 .scr {{ flex: 1; background: #efe7de; border-radius: calc(var(--u)*2.7); overflow: hidden; display: flex; flex-direction: column; font-family: Inter, sans-serif; }}
@@ -73,7 +99,7 @@ PHONE_CSS = '''
 .sb {{ font-size: calc(var(--u)*0.78); color: #b9e6f5; margin-top: 2px; }}
 .body {{ flex: 1; padding: calc(var(--u)*0.9); display: flex; flex-direction: column; justify-content: flex-end; gap: calc(var(--u)*0.6); overflow: hidden; background-image: radial-gradient(rgba(7,51,64,.06) 1px, transparent 1px); background-size: calc(var(--u)*1.2) calc(var(--u)*1.2); }}
 .day {{ align-self: center; background: #fff; color: #5b6b73; font-size: calc(var(--u)*0.72); font-weight: 600; padding: calc(var(--u)*0.25) calc(var(--u)*0.8); border-radius: 8px; }}
-.m {{ max-width: 84%; padding: calc(var(--u)*0.55) calc(var(--u)*0.8) calc(var(--u)*0.4); border-radius: calc(var(--u)*0.8); font-size: calc(var(--u)*0.98); line-height: 1.32; color: #111b21; box-shadow: 0 1px 1px rgba(0,0,0,.08); }}
+.m {{ white-space: pre-line; max-width: 84%; padding: calc(var(--u)*0.55) calc(var(--u)*0.8) calc(var(--u)*0.4); border-radius: calc(var(--u)*0.8); font-size: calc(var(--u)*0.98); line-height: 1.32; color: #111b21; box-shadow: 0 1px 1px rgba(0,0,0,.08); }}
 .m.out {{ align-self: flex-start; background: #fff; border-top-left-radius: 3px; }}
 .m.in {{ align-self: flex-end; background: #d9fdd3; border-top-right-radius: 3px; }}
 .tm {{ text-align: right; font-size: calc(var(--u)*0.66); color: #667781; margin-top: 3px; }}
@@ -84,6 +110,22 @@ PHONE_CSS = '''
 .cb {{ margin-top: calc(var(--u)*0.5); text-align: center; background: {DEEP}; color: #fff; font-weight: 700; border-radius: calc(var(--u)*0.5); padding: calc(var(--u)*0.4); font-size: calc(var(--u)*0.88); }}
 .inp {{ display: flex; justify-content: space-between; align-items: center; margin: calc(var(--u)*0.6); background: #fff; border-radius: 99px; padding: calc(var(--u)*0.55) calc(var(--u)*1); color: #8696a0; font-size: calc(var(--u)*0.9); }}
 .mic {{ color: {DEEP}; }}
+.scr.ml {{ background: #fff; }}
+.mh {{ display: flex; gap: calc(var(--u)*0.7); align-items: center; padding: calc(var(--u)*0.8) calc(var(--u)*1); border-bottom: 1px solid #e3e8eb; }}
+.mh .av {{ background: {DEEP}; color: #fff; }}
+.mf {{ font-weight: 700; font-size: calc(var(--u)*0.9); color: {NAVY}; }}
+.ms {{ font-size: calc(var(--u)*0.85); color: #3b4a52; margin-top: 2px; }}
+.mnote {{ font-size: calc(var(--u)*0.72); color: #667781; padding: calc(var(--u)*0.5) calc(var(--u)*1) 0; font-weight: 600; letter-spacing: .5px; text-transform: uppercase; }}
+.body.mb {{ background: #fff; background-image: none; justify-content: flex-start; }}
+.sr {{ display: flex; gap: calc(var(--u)*0.7); border: 1px solid #e3e8eb; border-radius: calc(var(--u)*0.7); padding: calc(var(--u)*0.6); }}
+.sc {{ flex: none; width: calc(var(--u)*3); height: calc(var(--u)*3); border-radius: 50%; background: {TINT}; border: calc(var(--u)*0.18) solid {DEEP}; color: {NAVY}; font-weight: 700; font-size: calc(var(--u)*1.05); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; }}
+.sc span {{ font-size: calc(var(--u)*0.5); color: #667781; font-weight: 600; }}
+.sd {{ min-width: 0; }}
+.sn {{ font-weight: 700; font-size: calc(var(--u)*0.92); color: #111b21; }}
+.fit {{ font-size: calc(var(--u)*0.62); font-weight: 700; padding: 2px calc(var(--u)*0.4); border-radius: 99px; margin-left: 4px; white-space: nowrap; }}
+.fw {{ background: #dff5e3; color: #1e7a3a; }} .fa {{ background: #fdecd6; color: #a35a00; }} .fb {{ background: {TINT}; color: {DEEP}; }}
+.sw {{ font-size: calc(var(--u)*0.78); color: #3b4a52; margin-top: 3px; line-height: 1.3; }}
+.ck {{ font-size: calc(var(--u)*0.72); color: {DEEP}; margin-top: 3px; font-weight: 600; }}
 '''
 
 
@@ -91,21 +133,22 @@ def pro_page(spec, w, h, mode):
     """Layout with a realistic phone screen. mode: square | landscape | story."""
     chips = ''.join(f'<span class="chip">{html.escape(c)}</span>' for c in spec.get('chips', [])[:6])
     body = f'<p class="body">{html.escape(spec["body"])}</p>' if spec.get('body') else ''
+    mk = (lambda u: phone(spec['chat'], u)) if spec.get('chat') else (lambda u: phone_mail(spec['shortlist'], u))
     top = f'<div class="top"><img src="file://{LOGO}"><span class="kick">{html.escape(spec["kicker"])}</span></div>'
     head = f'<h1>{esc_head(spec["headline"])}</h1>'
     if mode == 'story':
         u, h1, bs, lg, kk, cs = 24, 82, 30, 110, 22, 23
-        main = f'''{top}{head}{body}<div class="pw" style="height:800px;width:560px;align-self:center">{phone(spec["chat"], u)}</div><div class="chips">{chips}</div>'''
+        main = f'''{top}{head}{body if len(spec.get("body", "")) < 110 else ""}<div class="pw" style="height:800px;width:560px;align-self:center">{mk(u)}</div><div class="chips">{chips}</div>'''
         mpad = '170px 72px 40px'
     elif mode == 'square':
         u, h1, bs, lg, kk, cs = 19.5, 64, 26, 110, 18, 19
         main = f'''<div class="row"><div class="col">{top}<div>{head}{body}</div><div class="chips">{chips}</div></div>
-<div class="pw" style="width:430px">{phone(spec["chat"], u)}</div></div>'''
+<div class="pw" style="width:430px">{mk(u)}</div></div>'''
         mpad = '48px 56px 40px'
     else:
         u, h1, bs, lg, kk, cs = 12, 44, 18, 66, 13, 13
         main = f'''<div class="row"><div class="col">{top}<div>{head}{body}</div><div class="chips">{chips}</div></div>
-<div class="pw" style="width:290px">{phone(spec["chat"], u)}</div></div>'''
+<div class="pw" style="width:290px">{mk(u)}</div></div>'''
         mpad = '30px 44px 24px'
     story = mode == 'story'
     return f'''<!doctype html><html><head><meta charset="utf-8"><style>
@@ -135,11 +178,19 @@ h1 {{ font-family: Display, Inter, sans-serif; font-size: {h1}px; line-height: 1
 .foot .e {{ font-weight: 600; font-size: {28 if story else (22 if mode == 'square' else 16)}px; white-space: nowrap; }}
 {PHONE_CSS.format(NAVY=NAVY, BRIGHT=BRIGHT, TINT=TINT, DEEP=DEEP)}
 </style></head><body><div class="wrap"><div class="main">{main}</div>
-<div class="foot"><span class="u"><span>Get started:</span> {SIGNUP}</span><span class="e">sales@havis.co.za</span></div></div></body></html>'''
+{foot(spec)}</div></body></html>'''
+
+
+def foot(spec):
+    c = spec.get('cta') or {}
+    label, link = html.escape(c.get('label', 'Get started:')), html.escape(c.get('link', SIGNUP))
+    email = c.get('email', 'sales@havis.co.za')
+    e = f'<span class="e">{html.escape(email)}</span>' if email else ''
+    return f'<div class="foot"><span class="u"><span>{label}</span> {link}</span>{e}</div>'
 
 
 def page(spec, w, h, square, story=False):
-    if spec.get('chat'):
+    if spec.get('chat') or spec.get('shortlist'):
         return pro_page(spec, w, h, 'story' if story else ('square' if square else 'landscape'))
     k = 1.0 if square else 0.62
     chips = ''.join(f'<span class="chip">{html.escape(c)}</span>' for c in spec.get('chips', [])[:8])

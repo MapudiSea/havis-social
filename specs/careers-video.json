@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "slug": "nexus-careers-video",
+  "hook": "Most students never visit the career office.",
+  "headline": "All of them are *on WhatsApp.*",
+  "chat_title": "Nexus Careers on WhatsApp",
+  "chat": {
+    "name": "Nexus Careers",
+    "sub": "Your job matches · online",
+    "messages": [
+      {"side": "out", "text": "Good morning Lindiwe. Today's jobs that match your CV:\n1. Junior Data Analyst, Midrand\n2. Graduate Trainee, Finance, Pretoria\n3. Remote Data Assistant", "time": "07:00"},
+      {"side": "in", "text": "APPLY 1", "time": "07:12"},
+      {"side": "out", "text": "Here's your cover note for Junior Data Analyst, plus three tips for your application.", "time": "07:12",
+       "card": {"title": "Cover note ready", "lines": ["Junior Data Analyst · Midrand", "3 tips to tailor your CV"]}}
+    ]
+  },
+  "points": ["Matched jobs every weekday", "Seven SA languages", "Monthly outcome reports"],
+  "end_title": "Nexus Careers",
+  "close": "Two-week pilot for universities, TVET colleges and youth programmes.",
+  "cta": {"link": "Book a pilot: havis.co.za", "email": ""}
+}

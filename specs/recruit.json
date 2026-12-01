@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-01",
+  "slug": "nexus-recruit-shortlist",
+  "kicker": "Nexus Recruit · Live now",
+  "headline": "200 CVs in. *A ranked shortlist in minutes.*",
+  "body": "Every CV read and scored out of 100 against your job spec, with the reasons, the gaps to check and draft outreach for your best fits.",
+  "chips": [
+    "Scores with reasons",
+    "Screening questions",
+    "Draft outreach",
+    "Your company's name"
+  ],
+  "shortlist": {
+    "from": "Acme Talent via Nexus Recruit",
+    "subject": "Shortlist: Financial Accountant, Pretoria",
+    "note": "30 CVs read · top 4 shown",
+    "rows": [
+      {
+        "name": "Candidate 14",
+        "score": 91,
+        "fit": "Within range",
+        "why": "CA(SA), 6 years IFRS reporting, led month-end close for a listed group",
+        "check": "Team management experience"
+      },
+      {
+        "name": "Candidate 03",
+        "score": 86,
+        "fit": "Within range",
+        "why": "BCom Hons, 5 years audit at a Big 4 firm, strong consolidation work",
+        "check": "Industry experience outside audit"
+      },
+      {
+        "name": "Candidate 22",
+        "score": 82,
+        "fit": "Above range",
+        "why": "8 years financial accounting, Pastel and SAP, tax submissions",
+        "check": "Salary expectations"
+      },
+      {
+        "name": "Candidate 09",
+        "score": 77,
+        "fit": "Within range",
+        "why": "4 years accounting, SAIPA member, payroll and VAT",
+        "check": "IFRS depth"
+      }
+    ]
+  },
+  "cta": {
+    "label": "Sign up:",
+    "link": "havisnexus.havis.co.za/form/nexus-recruit-signup",
+    "email": ""
+  }
+}
