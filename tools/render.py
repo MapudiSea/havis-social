@@ -19,6 +19,8 @@ Spec fields:
              "messages": [{"side": "in"|"out", "text": "...", "time": "07:42",
                            "card": {"title": "...", "lines": ["..."], "button": "..."}}]}
             (card and button optional; at most 4 messages)
+  story_skip optional int: drop this many leading chat messages in the story only
+            (the story phone is shorter, so long chats get cut at the top)
   cta       optional footer: {"label": "Sign up:", "link": "havisnexus.havis.co.za/form/nexus-recruit-signup", "email": ""}
             (email "" hides it; default is the Nexus sign-up link and sales@havis.co.za)
   shortlist optional, instead of chat: a phone showing a Nexus Recruit shortlist email:
@@ -136,6 +138,9 @@ def pro_page(spec, w, h, mode):
     mk = (lambda u: phone(spec['chat'], u)) if spec.get('chat') else (lambda u: phone_mail(spec['shortlist'], u))
     top = f'<div class="top"><img src="file://{LOGO}"><span class="kick">{html.escape(spec["kicker"])}</span></div>'
     head = f'<h1>{esc_head(spec["headline"])}</h1>'
+    if mode == 'story' and spec.get('chat') and spec.get('story_skip'):
+        chat = dict(spec['chat'], messages=spec['chat']['messages'][int(spec['story_skip']):])
+        mk = lambda u: phone(chat, u)
     if mode == 'story':
         u, h1, bs, lg, kk, cs = 24, 82, 30, 110, 22, 23
         main = f'''{top}{head}{body if len(spec.get("body", "")) < 110 else ""}<div class="pw" style="height:800px;width:560px;align-self:center">{mk(u)}</div><div class="chips">{chips}</div>'''

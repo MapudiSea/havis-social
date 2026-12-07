@@ -16,3 +16,4 @@
 | 2026-12-01 (Recruit video) | Nexus Recruit (video) | 200 CVs for one role? Get a ranked shortlist in minutes. | LinkedIn 6b0f29f3bda41dabf8b55a36, reel 6b0f29f783a0f5cd3edfc1a8, story 6b0f29f946f31e069e630f54 (drafts) |
 | 2026-12-01 (Careers) | Nexus Careers pilot | A job coach on WhatsApp for every one of your students. | LinkedIn 6b0f29fe46f31e069e63158a, Instagram 6b0f2a0283a0f5cd3edfca21, story 6b0f2a05afe7d4ff7a88dddd (drafts) |
 | 2026-12-01 (Careers video) | Nexus Careers pilot (video) | Most students never visit the career office. All of them are on WhatsApp. | LinkedIn 6b0f2a0946f31e069e632047, reel 6b0f2a0cafe7d4ff7a88e1c4, story 6b0f2a0e46f31e069e632457 (drafts) |
+| 2026-12-07 | The business portal | Your team runs Nexus. No IT staff needed. | (pending) |

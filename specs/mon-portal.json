@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-07",
+  "slug": "business-portal",
+  "kicker": "Nexus · The business portal",
+  "headline": "Your team runs Nexus. *No IT staff needed.*",
+  "body": "Update FAQs, upload shipments by CSV and manage invoices, claims and tickets from one portal, and Nexus answers with it on WhatsApp.",
+  "chips": [
+    "Update FAQs",
+    "Shipments by CSV",
+    "Invoices, claims, tickets",
+    "Assistants on or off"
+  ],
+  "chat": {
+    "name": "Ridgeway Wholesale",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Sawubona. Are you open on 16 Dec?",
+        "time": "08:12"
+      },
+      {
+        "side": "out",
+        "text": "Sawubona, Lerato. We're closed on 16 Dec and open on 17 Dec from 07:30.",
+        "time": "08:12"
+      },
+      {
+        "side": "in",
+        "text": "Thanks. Has ORD-55120 been dispatched?",
+        "time": "08:14"
+      },
+      {
+        "side": "out",
+        "text": "Yes, it left this morning.",
+        "time": "08:14",
+        "card": {
+          "title": "Order ORD-55120",
+          "lines": [
+            "Waybill RW-884213",
+            "Dispatched 7 Dec · Due 9 Dec"
+          ],
+          "button": "Track delivery"
+        }
+      }
+    ]
+  },
+  "story_skip": 2
+}
