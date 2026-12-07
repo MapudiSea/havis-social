@@ -17,3 +17,9 @@
 | 2026-12-01 (Careers) | Nexus Careers pilot | A job coach on WhatsApp for every one of your students. | LinkedIn 6b0f29fe46f31e069e63158a, Instagram 6b0f2a0283a0f5cd3edfca21, story 6b0f2a05afe7d4ff7a88dddd (drafts) |
 | 2026-12-01 (Careers video) | Nexus Careers pilot (video) | Most students never visit the career office. All of them are on WhatsApp. | LinkedIn 6b0f2a0946f31e069e632047, reel 6b0f2a0cafe7d4ff7a88e1c4, story 6b0f2a0e46f31e069e632457 (drafts) |
 | 2026-12-07 | The business portal | Your team runs Nexus. No IT staff needed. | LinkedIn 6b162122214dac0209319576, Instagram 6b162123c54b0ff2c97a1ce6, story 6b162123e32eb2caf209be50 (drafts); Brevo campaign 8 |
+| 2026-12-07 (extra) | 30-day pilot | Try Nexus on your own WhatsApp number for 30 days. | LinkedIn 6b16f7f5ef482d194dc56b55, Instagram 6b16f7f6ef482d194dc56bb5, story 6b16f7f7d77e45e9d1afa72a (drafts) |
+| 2026-12-07 (extra) | Lower costs and faster cash flow (video) | Customers pay right in the chat. | LinkedIn 6b16f7f7d77e45e9d1afa75a, reel 6b16f7f8b7b5a4d8d64c876e, story 6b16f7f9fe1b18a6f1a5f1e9 (drafts) |
+| 2026-12-07 (extra) | Who it's for: property managers | Tenants get answers at midnight. Your team gets to sleep. | LinkedIn 6b16f80ccc739b9e61cd028e, Instagram 6b16f80def482d194dc573d4, story 6b16f80dfe1b18a6f1a5f9c8 (drafts) |
+| 2026-12-07 (extra) | 24/7 instant answers, schools (video) | Nexus keeps answering all night. | LinkedIn 6b16f80ed77e45e9d1afb1c8, reel 6b16f80fb7b5a4d8d64c8f18, story 6b16f80fb7b5a4d8d64c8f39 (drafts) |
+| 2026-12-07 (extra) | Who it's for: practices | Fewer calls at reception. Patients still get answers. | LinkedIn 6b16f822b7b5a4d8d64c9f64, Instagram 6b16f823ef482d194dc580ce, story 6b16f824ef482d194dc5810c (drafts) |
+| 2026-12-07 (extra) | Seven languages (video) | Nexus replies in seven SA languages. | LinkedIn 6b16f826cc739b9e61cd1619, reel 6b16f82ed77e45e9d1afd44a, story 6b16f8301ce13781daf15c92 (drafts) |
