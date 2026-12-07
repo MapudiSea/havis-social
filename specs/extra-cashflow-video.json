@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-07",
+  "slug": "cash-flow-video",
+  "hook": "Invoices sent. Payments still late.",
+  "headline": "Customers pay *right in the chat.*",
+  "chat_title": "Payments on WhatsApp",
+  "chat": {
+    "name": "Kopano Supplies",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Morning. What do I owe on my account?",
+        "time": "08:05"
+      },
+      {
+        "side": "out",
+        "text": "Morning Sipho. You have one open invoice.",
+        "time": "08:05",
+        "card": {
+          "title": "Invoice INV-30418",
+          "lines": [
+            "Account KS-2291 · due 10 Dec"
+          ],
+          "button": "Pay securely with Paystack"
+        }
+      },
+      {
+        "side": "in",
+        "text": "Paid. Dankie!",
+        "time": "08:07"
+      },
+      {
+        "side": "out",
+        "text": "Received, thank you. INV-30418 is marked paid and your receipt is below.",
+        "time": "08:07"
+      }
+    ]
+  },
+  "points": [
+    "Secure Paystack payment links",
+    "Invoices update automatically",
+    "Double payments flagged"
+  ],
+  "close": "Built for wholesalers, retailers and online shops."
+}

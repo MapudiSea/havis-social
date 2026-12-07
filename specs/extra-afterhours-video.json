@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-07",
+  "slug": "after-hours-video",
+  "hook": "Your office closes at 5pm.",
+  "headline": "Nexus keeps *answering all night.*",
+  "chat_title": "A parent asks at 21:32",
+  "chat": {
+    "name": "Greenhill College",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Hi, when does term 1 start next year?",
+        "time": "21:32"
+      },
+      {
+        "side": "out",
+        "text": "Hi Mrs Dlamini. Here are the key dates.",
+        "time": "21:32",
+        "card": {
+          "title": "School calendar 2027",
+          "lines": [
+            "Term 1 starts 14 Jan",
+            "Grade 8 orientation 13 Jan"
+          ]
+        }
+      },
+      {
+        "side": "in",
+        "text": "Is the uniform shop open on Saturday?",
+        "time": "21:33"
+      },
+      {
+        "side": "out",
+        "text": "Yes, Saturdays from 08:00 to 12:00.",
+        "time": "21:33"
+      }
+    ]
+  },
+  "points": [
+    "Answers from your FAQs",
+    "Answers day and night",
+    "Staff step in when needed"
+  ],
+  "close": "Built for schools, practices, gyms and property managers."
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-07",
+  "slug": "languages-video",
+  "hook": "Not every customer prefers English.",
+  "headline": "Nexus replies in *seven SA languages.*",
+  "chat_title": "Your customer, their language",
+  "chat": {
+    "name": "Mvelo Home Store",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Sawubona. Where is my order ORD-77310?",
+        "time": "10:21"
+      },
+      {
+        "side": "out",
+        "text": "Sawubona, Mandla. It's on its way today.",
+        "time": "10:21",
+        "card": {
+          "title": "Order ORD-77310",
+          "lines": [
+            "Waybill MV-552190",
+            "Out for delivery"
+          ],
+          "button": "Track delivery"
+        }
+      },
+      {
+        "side": "in",
+        "text": "Ngiyabonga!",
+        "time": "10:22"
+      }
+    ]
+  },
+  "points": [
+    "English, isiZulu and isiXhosa",
+    "Afrikaans, Sesotho, Setswana, Sepedi",
+    "Same answers in every language"
+  ],
+  "close": "Built for online shops, retailers and couriers."
+}

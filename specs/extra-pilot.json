@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-07",
+  "slug": "pilot-30-day",
+  "kicker": "Nexus · 30-day pilot",
+  "headline": "Try Nexus on your own WhatsApp number *for 30 days.*",
+  "body": "Load your FAQs, connect your WhatsApp number and see how Nexus handles real customers before you commit.",
+  "chips": [
+    "Your own WhatsApp number",
+    "Your own FAQs",
+    "Handover to staff",
+    "Measurable service"
+  ],
+  "chat": {
+    "name": "Pulse Fitness Club",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Hi, what time do you open on Sunday?",
+        "time": "21:47"
+      },
+      {
+        "side": "out",
+        "text": "Hi Thabo. On Sundays we're open 07:00 to 13:00.",
+        "time": "21:47"
+      },
+      {
+        "side": "in",
+        "text": "Can I freeze my membership for a month?",
+        "time": "21:48"
+      },
+      {
+        "side": "out",
+        "text": "I've passed this to our membership team. Nomsa will reply in the morning.",
+        "time": "21:48",
+        "card": {
+          "title": "Handed to staff",
+          "lines": [
+            "Request: membership freeze",
+            "Chat history shared with Nomsa"
+          ]
+        }
+      }
+    ]
+  },
+  "story_skip": 2
+}

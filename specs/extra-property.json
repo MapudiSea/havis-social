@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-07",
+  "slug": "property-managers",
+  "kicker": "Nexus · For property managers",
+  "headline": "Tenants get answers at midnight. *Your team gets to sleep.*",
+  "body": "Nexus answers tenant questions from your FAQs on WhatsApp, lets them check and pay what they owe, and hands urgent issues to your team.",
+  "chips": [
+    "24/7 tenant answers",
+    "Pay by Paystack link",
+    "Receipts on WhatsApp",
+    "Handover for urgent issues"
+  ],
+  "chat": {
+    "name": "Ridgeview Estates",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Hi, what do I owe for December?",
+        "time": "22:14"
+      },
+      {
+        "side": "out",
+        "text": "Hi Anele. Here's your December invoice.",
+        "time": "22:14",
+        "card": {
+          "title": "Unit 14B · INV-40127",
+          "lines": [
+            "December levy · due 15 Dec"
+          ],
+          "button": "Pay securely with Paystack"
+        }
+      },
+      {
+        "side": "in",
+        "text": "Also, my gate remote isn't working.",
+        "time": "22:16"
+      },
+      {
+        "side": "out",
+        "text": "I've passed this to the estate office with your unit details. They'll contact you in the morning.",
+        "time": "22:16"
+      }
+    ]
+  },
+  "story_skip": 2
+}

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-07",
+  "slug": "practices",
+  "kicker": "Nexus · For practices",
+  "headline": "Fewer calls at reception. *Patients still get answers.*",
+  "body": "Nexus answers questions about hours, accounts and payments on your WhatsApp number, and hands everything else to your staff.",
+  "chips": [
+    "Answers from your FAQs",
+    "Check and pay accounts",
+    "Receipts on WhatsApp",
+    "Handover to staff"
+  ],
+  "chat": {
+    "name": "Bloomfield Practice",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Morning. Are you open on Saturday?",
+        "time": "07:52"
+      },
+      {
+        "side": "out",
+        "text": "Morning Zanele. Saturdays we're open 08:00 to 12:00.",
+        "time": "07:52"
+      },
+      {
+        "side": "in",
+        "text": "Can I pay my account here?",
+        "time": "07:53"
+      },
+      {
+        "side": "out",
+        "text": "Yes. Here's your open invoice.",
+        "time": "07:53",
+        "card": {
+          "title": "Account BFP-6610",
+          "lines": [
+            "Invoice INV-21874",
+            "Consultation · 2 Dec"
+          ],
+          "button": "Pay securely with Paystack"
+        }
+      }
+    ]
+  },
+  "story_skip": 2
+}
