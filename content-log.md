@@ -23,3 +23,4 @@
 | 2026-12-07 (extra) | 24/7 instant answers, schools (video) | Nexus keeps answering all night. | LinkedIn 6b16f80ed77e45e9d1afb1c8, reel 6b16f80fb7b5a4d8d64c8f18, story 6b16f80fb7b5a4d8d64c8f39 (drafts) |
 | 2026-12-07 (extra) | Who it's for: practices | Fewer calls at reception. Patients still get answers. | LinkedIn 6b16f822b7b5a4d8d64c9f64, Instagram 6b16f823ef482d194dc580ce, story 6b16f824ef482d194dc5810c (drafts) |
 | 2026-12-07 (extra) | Seven languages (video) | Nexus replies in seven SA languages. | LinkedIn 6b16f826cc739b9e61cd1619, reel 6b16f82ed77e45e9d1afd44a, story 6b16f8301ce13781daf15c92 (drafts) |
+| 2026-12-08 | Connects to your systems (video) | Nexus checks the account itself. | (pending) |

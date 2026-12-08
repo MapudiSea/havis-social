@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-08",
+  "slug": "connected-network",
+  "hook": "Agents spend hours looking up accounts.",
+  "headline": "Nexus *checks the account itself.*",
+  "chat_title": "Linked to your network systems",
+  "chat": {
+    "name": "Kestrel Fibre Support",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Morning. Is my line actually up? The internet feels slow.",
+        "time": "07:48"
+      },
+      {
+        "side": "out",
+        "text": "Morning Thabo. I checked your account on our network system. Your line is online and there is no outage in your area.",
+        "time": "07:48",
+        "card": {
+          "title": "Account FB-40921",
+          "lines": [
+            "Line status: online",
+            "Area outages: none"
+          ],
+          "button": "Log a fault ticket"
+        }
+      },
+      {
+        "side": "in",
+        "text": "Ok, please log it so a technician can check.",
+        "time": "07:50"
+      },
+      {
+        "side": "out",
+        "text": "Done. Ticket INC-20588 is logged. I'll keep you updated right here.",
+        "time": "07:50"
+      }
+    ]
+  },
+  "points": [
+    "Billing, CRM, network linked",
+    "Live account answers",
+    "Fewer agent lookups"
+  ],
+  "close": "Built for ISPs, telcos and enterprise teams."
+}
