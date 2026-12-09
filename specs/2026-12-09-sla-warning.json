@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-09",
+  "slug": "sla-early-warning",
+  "kicker": "Nexus · For ISPs and telecoms",
+  "headline": "Know a ticket is at risk *before the SLA is missed.*",
+  "body": "Nexus logs every fault with a priority and SLA deadline, keeps the customer updated and warns your team before a deadline slips.",
+  "chips": [
+    "Priority on every ticket",
+    "SLA deadlines tracked",
+    "Early warning to your team",
+    "1–5 rating at close"
+  ],
+  "chat": {
+    "name": "Duneview Fibre Support",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Hi, my internet keeps dropping every few minutes since this morning.",
+        "time": "14:05"
+      },
+      {
+        "side": "out",
+        "text": "Sorry, Thabo. There's no known outage in your area, so I've logged a fault for our team.",
+        "time": "14:05",
+        "card": {
+          "title": "Ticket INC-30582",
+          "lines": [
+            "Priority P2 · Intermittent drops",
+            "SLA: resolve by 18:00 today"
+          ]
+        }
+      },
+      {
+        "side": "out",
+        "text": "Update: the fault at your street cabinet is fixed. Is your connection stable now?",
+        "time": "16:42"
+      },
+      {
+        "side": "in",
+        "text": "Yes, all stable now. Dankie!",
+        "time": "16:50"
+      }
+    ]
+  },
+  "story_skip": 1
+}
