@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-10",
+  "slug": "handover-video",
+  "hook": "Some questions need a real person.",
+  "headline": "Nexus hands the chat *to your team.*",
+  "chat_title": "Routine first, then your team",
+  "chat": {
+    "name": "Kestrel Wholesale",
+    "sub": "Nexus assistant \u00b7 online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Morning. Where is ORD-55120?",
+        "time": "07:52"
+      },
+      {
+        "side": "out",
+        "text": "Morning Thabo. Out for delivery today.",
+        "time": "07:52"
+      },
+      {
+        "side": "in",
+        "text": "Thanks. Can we open a branch account?",
+        "time": "07:53"
+      },
+      {
+        "side": "out",
+        "text": "I've passed this to Naledi in accounts. She'll reply here.",
+        "time": "07:53",
+        "card": {
+          "title": "Handed to accounts team",
+          "lines": [
+            "New branch trade account"
+          ]
+        }
+      }
+    ]
+  },
+  "points": [
+    "Routine answers 24/7",
+    "Hands over when needed",
+    "Your team takes over"
+  ],
+  "close": "Built for wholesalers, retailers and couriers."
+}
