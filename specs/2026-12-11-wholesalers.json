@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-11",
+  "slug": "wholesalers",
+  "kicker": "Nexus · For wholesalers",
+  "headline": "Your trade customers stop calling to ask *where's my order?*",
+  "body": "Nexus tracks orders, sends invoices with a Paystack link and logs delivery claims on your WhatsApp number, day and night.",
+  "chips": [
+    "Track by order or waybill",
+    "Pay by Paystack link",
+    "Claim numbers on the spot",
+    "Daily late-delivery list"
+  ],
+  "chat": {
+    "name": "Ridgeway Wholesale",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Sawubona. Where's order SO-58213?",
+        "time": "06:47"
+      },
+      {
+        "side": "out",
+        "text": "Morning Lindiwe. It's on today's route from our Midrand depot.",
+        "time": "06:47",
+        "card": {
+          "title": "Order SO-58213",
+          "lines": [
+            "Waybill RW-449102",
+            "Out for delivery · today"
+          ]
+        }
+      },
+      {
+        "side": "in",
+        "text": "Great. Can I pay the invoice now?",
+        "time": "06:48"
+      },
+      {
+        "side": "out",
+        "text": "Here it is. Your receipt comes on WhatsApp.",
+        "time": "06:48",
+        "card": {
+          "title": "Invoice INV-30418",
+          "lines": [
+            "Order SO-58213 · 11 Dec"
+          ],
+          "button": "Pay securely with Paystack"
+        }
+      }
+    ]
+  },
+  "story_skip": 2
+}

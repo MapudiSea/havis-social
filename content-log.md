@@ -26,3 +26,4 @@
 | 2026-12-08 | Connects to your systems (video) | Nexus checks the account itself. | LinkedIn 6b1772a98f7a00e624e981ad, reel 6b1772aafefd84487b3681f6, story 6b1772aa633bd0885ba663ce (drafts) |
 | 2026-12-09 | SLA-tracked support for ISPs | Know a ticket is at risk before the SLA is missed. | LinkedIn 6b18c42d94ff621856337c18, Instagram 6b18c42de1411cd0876c84a1, story 6b18c41c9deff8d778dda3c4 (drafts) |
 | 2026-12-10 | Handover to your team (video) | Nexus hands the chat to your team. | LinkedIn 6b1a159440c646cba9885ad7, reel 6b1a1594355f9248a6a10d8a, story 6b1a159440c646cba9885ad9 (drafts) |
+| 2026-12-11 | Who it's for: wholesalers | Your trade customers stop calling to ask where's my order? | (pending) |
