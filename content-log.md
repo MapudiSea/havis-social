@@ -27,4 +27,4 @@
 | 2026-12-09 | SLA-tracked support for ISPs | Know a ticket is at risk before the SLA is missed. | LinkedIn 6b18c42d94ff621856337c18, Instagram 6b18c42de1411cd0876c84a1, story 6b18c41c9deff8d778dda3c4 (drafts) |
 | 2026-12-10 | Handover to your team (video) | Nexus hands the chat to your team. | LinkedIn 6b1a159440c646cba9885ad7, reel 6b1a1594355f9248a6a10d8a, story 6b1a159440c646cba9885ad9 (drafts) |
 | 2026-12-11 | Who it's for: wholesalers | Your trade customers stop calling to ask where's my order? | LinkedIn 6b1b670cac1d802c2beab58c, Instagram 6b1b67158c76380bdda79fdb, story 6b1b6716898034b4522fc413 (drafts) |
-| 2026-12-12 | Deliveries and claims, couriers (video) | Every parcel tracked. Every late delivery logged. | (Buffer IDs pending) |
+| 2026-12-12 | Deliveries and claims, couriers (video) | Every parcel tracked. Every late delivery logged. | LinkedIn 6b1cb8a3eb81417f37e753bd, reel 6b1cb8a3669944ad5fae607d, story 6b1cb8a4f30f22d706a189d3 (drafts) |
