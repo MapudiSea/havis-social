@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-14",
+  "slug": "online-shops-peak",
+  "kicker": "Nexus · For online shops and retailers",
+  "headline": "Peak season. Same team. *Every customer answered.*",
+  "body": "Nexus tracks orders, answers from your FAQs and logs delivery claims on your WhatsApp number, 24/7, so the December rush doesn't swamp your team.",
+  "chips": [
+    "Track by order or waybill",
+    "Answers from your FAQs",
+    "Claim numbers on the spot",
+    "Hands over to your team"
+  ],
+  "chat": {
+    "name": "Marula Home Online",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Hi, where's order ORD-58817?",
+        "time": "21:14"
+      },
+      {
+        "side": "out",
+        "text": "Hi Naledi. It's on its way and due tomorrow.",
+        "time": "21:14",
+        "card": {
+          "title": "Order ORD-58817",
+          "lines": [
+            "Waybill MH-772310",
+            "Out for delivery · tomorrow"
+          ],
+          "button": "Track this parcel"
+        }
+      },
+      {
+        "side": "in",
+        "text": "Dankie! Can I swap it if the size is wrong?",
+        "time": "21:15"
+      },
+      {
+        "side": "out",
+        "text": "Yes, unworn items can be exchanged. Our team will contact you in the morning.",
+        "time": "21:15"
+      }
+    ]
+  },
+  "story_skip": 2
+}
