@@ -29,3 +29,4 @@
 | 2026-12-11 | Who it's for: wholesalers | Your trade customers stop calling to ask where's my order? | LinkedIn 6b1b670cac1d802c2beab58c, Instagram 6b1b67158c76380bdda79fdb, story 6b1b6716898034b4522fc413 (drafts) |
 | 2026-12-12 | Deliveries and claims, couriers (video) | Every parcel tracked. Every late delivery logged. | LinkedIn 6b1cb8a3eb81417f37e753bd, reel 6b1cb8a3669944ad5fae607d, story 6b1cb8a4f30f22d706a189d3 (drafts) |
 | 2026-12-14 | Who it's for: online shops and retailers | Peak season. Same team. Every customer answered. | LinkedIn 6b1f5ba2cc218f1d97e27035, Instagram 6b1f5baa5764005428b69cf4, story 6b1f5bab5764005428b69cf5 (drafts); Brevo campaign 9 |
+| 2026-12-15 | 30-day pilot, gyms (video) | Test Nexus on your own WhatsApp for 30 days. | (pending) |

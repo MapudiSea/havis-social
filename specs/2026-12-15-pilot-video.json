@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-15",
+  "slug": "pilot-video",
+  "hook": "Wondering if AI fits your business?",
+  "headline": "Test Nexus *on your own WhatsApp* for 30 days.",
+  "chat_title": "A gym, week one",
+  "chat": {
+    "name": "Corefit Gym",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Hi! Are you open on Saturday?",
+        "time": "06:12"
+      },
+      {
+        "side": "out",
+        "text": "Morning Thabo. Saturdays 06:00 to 14:00.",
+        "time": "06:12"
+      },
+      {
+        "side": "in",
+        "text": "Can I pay my December fees here?",
+        "time": "06:13"
+      },
+      {
+        "side": "out",
+        "text": "Yes, here's your invoice. Your receipt follows here.",
+        "time": "06:13",
+        "card": {
+          "title": "Invoice INV-30871",
+          "lines": [
+            "Membership · December · CF-1184"
+          ],
+          "button": "Pay securely with Paystack"
+        }
+      }
+    ]
+  },
+  "points": [
+    "30-day pilot",
+    "Runs on your own number",
+    "Answers from your FAQs"
+  ],
+  "close": "Built for gyms, schools, practices and shops."
+}
