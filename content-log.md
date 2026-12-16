@@ -30,3 +30,4 @@
 | 2026-12-12 | Deliveries and claims, couriers (video) | Every parcel tracked. Every late delivery logged. | LinkedIn 6b1cb8a3eb81417f37e753bd, reel 6b1cb8a3669944ad5fae607d, story 6b1cb8a4f30f22d706a189d3 (drafts) |
 | 2026-12-14 | Who it's for: online shops and retailers | Peak season. Same team. Every customer answered. | LinkedIn 6b1f5ba2cc218f1d97e27035, Instagram 6b1f5baa5764005428b69cf4, story 6b1f5bab5764005428b69cf5 (drafts); Brevo campaign 9 |
 | 2026-12-15 | 30-day pilot, gyms (video) | Test Nexus on your own WhatsApp for 30 days. | LinkedIn 6b20ad2548a3319c5512e28f, reel 6b20ad268f61f5c2da4aab63, story 6b20ad26cc9637228445e8dc (drafts) |
+| 2026-12-16 | Seven languages | Serve every customer in the language they choose. | (pending) |

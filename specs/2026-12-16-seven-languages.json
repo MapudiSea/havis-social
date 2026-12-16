@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-16",
+  "slug": "seven-languages",
+  "kicker": "Nexus · Seven South African languages",
+  "headline": "Serve every customer in the language *they choose.*",
+  "body": "Nexus replies in English, isiZulu, isiXhosa, Afrikaans, Sesotho, Setswana and Sepedi on your own WhatsApp number, 24/7.",
+  "chips": ["7 SA languages", "Answers from your FAQs", "24/7 on your number", "Hands over to your team"],
+  "chat": {
+    "name": "Thaba Fibre Support",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {"side": "in", "text": "Sawubona! My fibre is down. Is there an outage in my area?", "time": "08:02"},
+      {"side": "out", "text": "Sawubona Lindiwe. Yes, there is a known outage near you. I've logged it on your account and will keep you updated.", "time": "08:02",
+       "card": {"title": "Ticket INC-41862", "lines": ["Priority P2 · Area outage", "Updates on WhatsApp"]}},
+      {"side": "in", "text": "Ngiyabonga! Can my dad get help in Afrikaans?", "time": "08:04"},
+      {"side": "out", "text": "Yes. I reply in seven South African languages, including Afrikaans. He can message this number any time.", "time": "08:04"}
+    ]
+  },
+  "story_skip": 2
+}
