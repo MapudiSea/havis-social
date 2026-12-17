@@ -31,4 +31,4 @@
 | 2026-12-14 | Who it's for: online shops and retailers | Peak season. Same team. Every customer answered. | LinkedIn 6b1f5ba2cc218f1d97e27035, Instagram 6b1f5baa5764005428b69cf4, story 6b1f5bab5764005428b69cf5 (drafts); Brevo campaign 9 |
 | 2026-12-15 | 30-day pilot, gyms (video) | Test Nexus on your own WhatsApp for 30 days. | LinkedIn 6b20ad2548a3319c5512e28f, reel 6b20ad268f61f5c2da4aab63, story 6b20ad26cc9637228445e8dc (drafts) |
 | 2026-12-16 | Seven languages | Serve every customer in the language they choose. | LinkedIn 6b21fe9c3bd148c2c9a44a46, Instagram 6b21fe9dff6a69206465cad2, story 6b21fe9d5737ad86446055f9 (drafts) |
-| 2026-12-17 | The business portal, schools (video) | Update it once. Nexus answers it today. | (pending) |
+| 2026-12-17 | The business portal, schools (video) | Update it once. Nexus answers it today. | LinkedIn 6b235021f2e4ce8c6e56b80c, reel 6b235021b22d0a9fb2418974, story 6b2350217f34d5a51fcee410 (drafts) |
