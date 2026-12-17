@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-17",
+  "slug": "portal-video",
+  "hook": "New term dates? Parents ask all day.",
+  "headline": "Update it once. *Nexus answers it today.*",
+  "chat_title": "FAQ updated this morning",
+  "chat": {
+    "name": "Kingsridge Primary",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "When does Term 1 start?",
+        "time": "07:41"
+      },
+      {
+        "side": "out",
+        "text": "Morning Sipho. On 14 January, gates open 07:00.",
+        "time": "07:41"
+      },
+      {
+        "side": "in",
+        "text": "Dankie! Can I get my fees invoice?",
+        "time": "07:42"
+      },
+      {
+        "side": "out",
+        "text": "Here it is. Your receipt follows once paid.",
+        "time": "07:42",
+        "card": {
+          "title": "Invoice INV-41207",
+          "lines": [
+            "Term 1 fees · Account KP-2209"
+          ],
+          "button": "Pay securely with Paystack"
+        }
+      }
+    ]
+  },
+  "points": [
+    "Update FAQs yourself",
+    "Invoices in one place",
+    "No IT staff needed"
+  ],
+  "close": "Built for schools, practices and gyms."
+}
