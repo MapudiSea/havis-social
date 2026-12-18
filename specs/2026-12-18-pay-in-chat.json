@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-18",
+  "slug": "pay-in-chat",
+  "kicker": "Nexus · Payments on WhatsApp",
+  "headline": "Stop chasing invoices. Let customers *pay in the chat.*",
+  "body": "Nexus shows customers what they owe, sends a secure Paystack link, updates the invoice and sends the receipt on WhatsApp.",
+  "chips": [
+    "Paystack payment links",
+    "Invoices update automatically",
+    "Receipts on WhatsApp",
+    "Double payments flagged"
+  ],
+  "chat": {
+    "name": "Marula Connect Accounts",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Hi, what do I owe on my fibre account this month?",
+        "time": "07:41"
+      },
+      {
+        "side": "out",
+        "text": "Morning Thabo. Here is your latest invoice.",
+        "time": "07:41",
+        "card": {
+          "title": "Invoice INV-52017",
+          "lines": [
+            "Fibre account · Due 24 Dec"
+          ],
+          "button": "Pay securely with Paystack"
+        }
+      },
+      {
+        "side": "in",
+        "text": "Dankie! Just paid.",
+        "time": "07:44"
+      },
+      {
+        "side": "out",
+        "text": "Payment received, Thabo. Invoice marked paid. Your receipt is on its way here.",
+        "time": "07:44"
+      }
+    ]
+  },
+  "story_skip": 1
+}
