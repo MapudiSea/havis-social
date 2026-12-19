@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-19",
+  "slug": "cashflow-video",
+  "hook": "Routine questions are eating your team's day.",
+  "headline": "Fewer calls. *Faster cash in.*",
+  "chat_title": "Answered and paid in minutes",
+  "chat": {
+    "name": "Ridgeway Wholesale",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Sawubona. Are you open on Monday the 21st?",
+        "time": "06:12"
+      },
+      {
+        "side": "out",
+        "text": "Morning Thabo. Yes, 07:00 to 17:00. Anything else?",
+        "time": "06:12"
+      },
+      {
+        "side": "in",
+        "text": "What's still open on my account?",
+        "time": "06:13"
+      },
+      {
+        "side": "out",
+        "text": "One invoice is due. Pay below and your receipt comes here.",
+        "time": "06:13",
+        "card": {
+          "title": "Invoice INV-30418",
+          "lines": [
+            "Account RW-5521 · Due 24 Dec"
+          ],
+          "button": "Pay securely with Paystack"
+        }
+      }
+    ]
+  },
+  "points": [
+    "Routine questions handled",
+    "Pay links in the chat",
+    "Receipts sent automatically"
+  ],
+  "close": "Built for wholesalers, retailers and couriers."
+}
