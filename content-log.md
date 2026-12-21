@@ -34,3 +34,4 @@
 | 2026-12-17 | The business portal, schools (video) | Update it once. Nexus answers it today. | LinkedIn 6b235021f2e4ce8c6e56b80c, reel 6b235021b22d0a9fb2418974, story 6b2350217f34d5a51fcee410 (drafts) |
 | 2026-12-18 | Payments in the chat | Stop chasing invoices. Let customers pay in the chat. | LinkedIn 6b24a1ab9ad967ec1ee971b4, Instagram 6b24a1ac4487d8c96919e17d, story 6b24a1acfe56bf747ce34a6b (drafts) |
 | 2026-12-19 | Lower costs and faster cash flow, wholesalers (video) | Fewer calls. Faster cash in. | LinkedIn 6b25f30bb69b913abb996613, reel 6b25f30ba35e6e409d97878a, story 6b25f30b26775268ff214628 (drafts) |
+| 2026-12-21 | 24/7 instant answers, property groups | The office closes for the holidays. Nexus keeps answering. | pending |

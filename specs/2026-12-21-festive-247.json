@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-21",
+  "slug": "festive-247",
+  "kicker": "Nexus \u00b7 24/7 answers on WhatsApp",
+  "headline": "The office closes for the holidays. *Nexus keeps answering.*",
+  "body": "Nexus answers customers from your own FAQs at any hour, and hands the chat to your team when a person is needed.",
+  "chips": [
+    "Answers 24/7",
+    "From your own FAQs",
+    "Seven SA languages",
+    "Handover to your team"
+  ],
+  "chat": {
+    "name": "Kestrel Property Group",
+    "sub": "Nexus assistant \u00b7 online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Hi, is the leasing office open over Christmas?",
+        "time": "22:14"
+      },
+      {
+        "side": "out",
+        "text": "Evening Lerato. Here are our festive season hours.",
+        "time": "22:14",
+        "card": {
+          "title": "Festive season hours",
+          "lines": [
+            "Office closed 24 to 28 Dec",
+            "Reopens 29 Dec at 08:00"
+          ]
+        }
+      },
+      {
+        "side": "in",
+        "text": "And is refuse still collected this week?",
+        "time": "22:15"
+      },
+      {
+        "side": "out",
+        "text": "Yes, on Wednesday 23 Dec as usual. Reply TEAM anytime to speak to a person.",
+        "time": "22:15"
+      }
+    ]
+  },
+  "story_skip": 1
+}
