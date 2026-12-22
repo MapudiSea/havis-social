@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "slug": "storyline-billing",
+  "business": "Marula Connect Accounts",
+  "characters": {
+    "lerato": {"skin": "brown", "hair": "#1b120e", "hair_style": "puff", "shirt": "#d9894a"},
+    "sipho": {"skin": "deep", "hair": "#120c09", "hair_style": "short", "shirt": "#ffffff", "headset": true}
+  },
+  "scenes": [
+    {"type": "person", "character": "lerato", "setting": "home_night", "mood": "worried", "phone": true,
+     "kicker": "21:14 · After hours", "title": "Lerato needs *one answer.*", "say": "\"Did my December payment go through?\"", "duration": 4.6},
+    {"type": "chat", "kicker": "21:14 · She asks on WhatsApp", "title": "Nexus checks *her own account.*", "duration": 5.6,
+     "messages": [
+       {"side": "in", "text": "Hi. Is my December payment in?", "time": "21:14"},
+       {"side": "out", "text": "Hi Lerato. I checked our billing system. Your December payment is in.", "time": "21:14",
+        "card": {"title": "Account MC-77214", "lines": ["Invoice INV-30418: paid"], "button": "View itemised invoice"}},
+       {"side": "in", "text": "Dankie! Send the receipt please.", "time": "21:15"},
+       {"side": "out", "text": "Done. Receipt RC-30871 is in this chat.", "time": "21:15"}]},
+    {"type": "person", "character": "lerato", "setting": "home_night", "mood": "happy", "phone": true,
+     "kicker": "21:15 · Paid, with a receipt", "title": "Answered from *the billing system.*", "say": "Dankie! 🙌", "duration": 2.8},
+    {"type": "person", "character": "sipho", "setting": "office_day", "mood": "calm",
+     "kicker": "08:00 · Next morning", "title": "Sipho's team starts on *what needs a person.*", "say": "\"No payment callbacks today. Faults first.\"", "duration": 3.6},
+    {"type": "end", "kicker": "Nexus for telcos, ISPs and enterprise teams", "headline": "Answers straight from *your own systems.*", "duration": 2.9}
+  ]
+}
