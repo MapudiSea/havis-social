@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-22",
+  "slug": "billing-linked-video",
+  "hook": "Some questions only the account can answer.",
+  "headline": "Answers straight from *your own systems.*",
+  "chat_title": "Linked to your billing system",
+  "chat": {
+    "name": "Marula Connect Accounts",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Hi. Is my December payment in?",
+        "time": "21:14"
+      },
+      {
+        "side": "out",
+        "text": "Hi Lerato. I checked our billing system. Your December payment is in.",
+        "time": "21:14",
+        "card": {
+          "title": "Account MC-77214",
+          "lines": [
+            "Invoice INV-30418: paid"
+          ],
+          "button": "View itemised invoice"
+        }
+      },
+      {
+        "side": "in",
+        "text": "Dankie! Send the receipt please.",
+        "time": "21:15"
+      },
+      {
+        "side": "out",
+        "text": "Done. Receipt RC-30871 is in this chat.",
+        "time": "21:15"
+      }
+    ]
+  },
+  "points": [
+    "Live account answers",
+    "No agent lookups",
+    "Receipts on WhatsApp"
+  ],
+  "close": "Built for telcos, ISPs and enterprise teams."
+}

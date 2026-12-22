@@ -35,3 +35,4 @@
 | 2026-12-18 | Payments in the chat | Stop chasing invoices. Let customers pay in the chat. | LinkedIn 6b24a1ab9ad967ec1ee971b4, Instagram 6b24a1ac4487d8c96919e17d, story 6b24a1acfe56bf747ce34a6b (drafts) |
 | 2026-12-19 | Lower costs and faster cash flow, wholesalers (video) | Fewer calls. Faster cash in. | LinkedIn 6b25f30bb69b913abb996613, reel 6b25f30ba35e6e409d97878a, story 6b25f30b26775268ff214628 (drafts) |
 | 2026-12-21 | 24/7 instant answers, property groups | The office closes for the holidays. Nexus keeps answering. | LinkedIn 6b28961bf2c012c1b79c316a, Instagram 6b28961b544619e16056db61, story 6b28961c1ade8fa540df13ce (drafts); Brevo campaign 10 |
+| 2026-12-22 | Connects to your systems, telcos billing (video) | Answers straight from your own systems. | (Buffer IDs pending) |
