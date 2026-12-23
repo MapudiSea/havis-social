@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-23",
+  "slug": "handover-retail",
+  "kicker": "Nexus · Handover to your team",
+  "headline": "When a customer needs a person, *your team takes the chat.*",
+  "body": "Nexus answers the routine questions on your WhatsApp number 24/7 and hands the chat to your staff the moment a person is needed.",
+  "chips": [
+    "Routine questions answered 24/7",
+    "Hands over when a person is needed",
+    "Same WhatsApp number",
+    "Seven SA languages"
+  ],
+  "chat": {
+    "name": "Saltwood Furniture",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {"side": "in", "text": "Hi, is my couch order still arriving on Tuesday?", "time": "10:12"},
+      {"side": "out", "text": "Morning Lindiwe. Yes, it is booked for Tuesday.", "time": "10:12",
+       "card": {"title": "Order SW-40815", "lines": ["Couch · Delivery Tue 29 Dec", "Waybill SWD-118204"]}},
+      {"side": "in", "text": "Great. Can I speak to someone about the fabric colour?", "time": "10:14"},
+      {"side": "out", "text": "Of course. I'm passing this chat to Sipho in our sales team. He'll reply right here.", "time": "10:14"}
+    ]
+  },
+  "story_skip": 1
+}
