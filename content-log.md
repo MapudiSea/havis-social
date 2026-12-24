@@ -38,4 +38,4 @@
 | 2026-12-22 | Connects to your systems, telcos billing (video) | Answers straight from your own systems. | LinkedIn 6b29e7a8b3fbd43a63ab0586, reel 6b29e7a98ce2727aa116f50d, story 6b29e7a9b3b57be55d1362aa (drafts) |
 | 2026-12-22 (storyline sample) | Connects to your systems, storyline (video) | Answers straight from your own systems. | LinkedIn 6b29f8c1b3b57be55d194f9d, reel 6b29f8c1b3fbd43a63b14765, story 6b29f8c1b73269c5661df9ab (drafts) |
 | 2026-12-23 | Handover to your team, retailers | When a customer needs a person, your team takes the chat. | LinkedIn 6b2b3925e4cc67a486ded7db, Instagram 6b2b3925e4cc67a486ded7dc, story 6b2b3926e4cc67a486ded7dd (drafts) |
-| 2026-12-24 | SLA-tracked support for ISPs (storyline video; Kagiso, customer, and Anele, support lead) | Every fault ticket tracked to its SLA. | Buffer IDs pending |
+| 2026-12-24 | SLA-tracked support for ISPs (storyline video; Kagiso, customer, and Anele, support lead) | Every fault ticket tracked to its SLA. | LinkedIn 6b2c8af03bd26f9f13154b58, reel 6b2c8af003970872cc97518a, story 6b2c8af119ced2050a8a20d8 (drafts) |
