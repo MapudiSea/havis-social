@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-24",
+ "slug": "sla-isp-storyline",
+ "business": "Kestrel Fibre Support",
+ "characters": {
+  "kagiso": {
+   "skin": "medium",
+   "hair": "#2a1a12",
+   "hair_style": "short",
+   "shirt": "#2e8b57"
+  },
+  "anele": {
+   "skin": "deep",
+   "hair": "#0f0a08",
+   "hair_style": "bun",
+   "shirt": "#7b5ea7",
+   "headset": true
+  }
+ },
+ "scenes": [
+  {
+   "type": "person",
+   "character": "kagiso",
+   "setting": "home_night",
+   "mood": "worried",
+   "phone": true,
+   "kicker": "19:40 · After hours",
+   "title": "Kagiso's fibre is *down tonight.*",
+   "say": "\"Is it an outage, or just me?\"",
+   "duration": 4.6
+  },
+  {
+   "type": "chat",
+   "kicker": "19:41 · He asks on WhatsApp",
+   "title": "Nexus checks, then *logs a ticket.*",
+   "duration": 5.8,
+   "messages": [
+    {
+     "side": "in",
+     "text": "Hi. My fibre has been down since 19:00.",
+     "time": "19:41"
+    },
+    {
+     "side": "out",
+     "text": "Hi Kagiso. No known outage in your area, so I've logged a fault ticket.",
+     "time": "19:41",
+     "card": {
+      "title": "Ticket INC-41736",
+      "lines": [
+       "Priority P2 · No connection",
+       "SLA deadline tracked"
+      ],
+      "button": "View ticket"
+     }
+    },
+    {
+     "side": "in",
+     "text": "Ke a leboha. Please keep me posted.",
+     "time": "19:42"
+    },
+    {
+     "side": "out",
+     "text": "I'll update you here until it's fixed.",
+     "time": "19:42"
+    }
+   ]
+  },
+  {
+   "type": "person",
+   "character": "kagiso",
+   "setting": "home_night",
+   "mood": "happy",
+   "phone": true,
+   "kicker": "19:42 · Ticket logged",
+   "title": "Logged, with *updates to follow.*",
+   "say": "\"Sorted. No call centre queue!\"",
+   "duration": 2.8
+  },
+  {
+   "type": "person",
+   "character": "anele",
+   "setting": "office_day",
+   "mood": "calm",
+   "kicker": "08:05 · Support desk",
+   "title": "Anele sees *every SLA deadline.*",
+   "say": "\"Nexus warned us before any SLA slipped.\"",
+   "duration": 3.6
+  },
+  {
+   "type": "end",
+   "kicker": "Nexus for ISPs and telecoms",
+   "headline": "Every fault ticket *tracked to its SLA.*",
+   "duration": 2.9
+  }
+ ]
+}
