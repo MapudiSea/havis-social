@@ -40,4 +40,4 @@
 | 2026-12-23 | Handover to your team, retailers | When a customer needs a person, your team takes the chat. | LinkedIn 6b2b3925e4cc67a486ded7db, Instagram 6b2b3925e4cc67a486ded7dc, story 6b2b3926e4cc67a486ded7dd (drafts) |
 | 2026-12-24 | SLA-tracked support for ISPs (storyline video; Kagiso, customer, and Anele, support lead) | Every fault ticket tracked to its SLA. | LinkedIn 6b2c8af03bd26f9f13154b58, reel 6b2c8af003970872cc97518a, story 6b2c8af119ced2050a8a20d8 (drafts) |
 | 2026-12-25 | "Where's my parcel?" deliveries and claims, retailers that deliver | A late parcel gets a claim number, not a hold queue. | LinkedIn 6b2ddc273b7750b7ea62d7d2, Instagram 6b2ddc276a8dfd2bf79b0bb8, story 6b2ddc273b7750b7ea62d7d3 (drafts) |
-| 2026-12-25 (extra) | Merry Christmas greeting (static) | Merry Christmas | (Buffer IDs pending) |
+| 2026-12-25 (extra) | Merry Christmas greeting (static) | Merry Christmas | LinkedIn 6b2e2113b153ef714d12d16f, Instagram 6b2e21133b7750b7ea76603a, story 6b2e2113b153ef714d12d170 (drafts) |
