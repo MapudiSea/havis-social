@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-25",
+  "slug": "parcel-claims",
+  "kicker": "Nexus · For retailers that deliver",
+  "headline": "A late parcel gets a *claim number*, not a hold queue.",
+  "body": "Customers track orders by waybill, order number or phone number on WhatsApp, and report late, damaged or missing items with a claim number straight away.",
+  "chips": [
+    "Track by waybill, order or phone",
+    "Claim number on the spot",
+    "Daily late-delivery list",
+    "24/7 on your own WhatsApp"
+  ],
+  "chat": {
+    "name": "Kestrel Home Store",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Hi, my order KH-51207 was due yesterday and still hasn't arrived.",
+        "time": "19:52"
+      },
+      {
+        "side": "out",
+        "text": "Sorry, Lindiwe. Your parcel is running late, so I've logged a claim.",
+        "time": "19:52",
+        "card": {
+          "title": "Claim CLM-7731",
+          "lines": [
+            "Late delivery · Order KH-51207",
+            "Waybill KX-880412",
+            "On today's late-delivery list"
+          ]
+        }
+      },
+      {
+        "side": "in",
+        "text": "Great, thank you!",
+        "time": "19:53"
+      },
+      {
+        "side": "out",
+        "text": "Pleasure. Check on it here any time.",
+        "time": "19:53"
+      }
+    ]
+  },
+  "story_skip": 1
+}
