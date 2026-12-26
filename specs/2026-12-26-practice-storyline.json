@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-26",
+  "slug": "practice-storyline",
+  "business": "Jacaranda Family Practice",
+  "characters": {
+    "nadia": {"skin": "light", "hair": "#4a2c1a", "hair_style": "long", "shirt": "#2a9d8f"},
+    "thandeka": {"skin": "brown", "hair": "#140d0a", "hair_style": "puff", "shirt": "#c9a227"}
+  },
+  "scenes": [
+    {"type": "person", "character": "nadia", "setting": "home_night", "mood": "worried", "phone": true,
+     "kicker": "20:10 · After hours", "title": "Nadia wants her account *settled tonight.*", "say": "\"What do I still owe the practice?\"", "duration": 4.6},
+    {"type": "chat", "kicker": "20:11 · She asks on WhatsApp", "title": "Nexus shows it, *she pays.*", "duration": 5.8,
+     "messages": [
+       {"side": "in", "text": "Hi. What do I still owe on my account?", "time": "20:11"},
+       {"side": "out", "text": "Hi Nadia. Here is your account. You can pay with a secure link.", "time": "20:11",
+        "card": {"title": "Account JFP-40192", "lines": ["Invoice INV-51327: open"], "button": "Pay securely with Paystack"}},
+       {"side": "in", "text": "Paid. Dankie!", "time": "20:13"},
+       {"side": "out", "text": "Payment received. Invoice updated, receipt RC-51327 is in this chat.", "time": "20:13"}]},
+    {"type": "person", "character": "nadia", "setting": "home_night", "mood": "happy", "phone": true,
+     "kicker": "20:13 · Paid, with a receipt", "title": "Settled. *No phone call.*", "say": "\"Done. Receipt and all!\"", "duration": 2.8},
+    {"type": "person", "character": "thandeka", "setting": "office_day", "mood": "calm",
+     "kicker": "08:00 · Next morning", "title": "Thandeka's desk is *free for patients.*", "say": "\"Fewer account calls. More time for patients.\"", "duration": 3.6},
+    {"type": "end", "kicker": "Nexus for medical and dental practices", "headline": "Patients settle accounts *right in WhatsApp.*", "duration": 2.9}
+  ]
+}
