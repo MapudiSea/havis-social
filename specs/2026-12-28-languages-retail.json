@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-28",
+  "slug": "languages-retail",
+  "kicker": "Nexus · Seven South African languages",
+  "headline": "Seven languages. One WhatsApp number. *Every customer served.*",
+  "body": "Nexus answers in English, isiZulu, isiXhosa, Afrikaans, Sesotho, Setswana and Sepedi, 24/7, from your own FAQs and order data.",
+  "chips": [
+    "7 SA languages",
+    "Order tracking in the chat",
+    "24/7 on your number",
+    "Hands over to your team"
+  ],
+  "chat": {
+    "name": "Mopane Home Stores",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Dumela! Can I ask my question in Setswana?",
+        "time": "19:36"
+      },
+      {
+        "side": "out",
+        "text": "Dumela Kabelo. Yes, I reply in seven SA languages, Setswana included.",
+        "time": "19:36"
+      },
+      {
+        "side": "in",
+        "text": "Great. Please track order MH‑27154.",
+        "time": "19:37"
+      },
+      {
+        "side": "out",
+        "text": "It's on its way.",
+        "time": "19:37",
+        "card": {
+          "title": "Order MH-27154",
+          "lines": [
+            "Out for delivery today",
+            "Waybill MHD-551930"
+          ],
+          "button": "Track delivery"
+        }
+      }
+    ]
+  },
+  "story_skip": 2
+}

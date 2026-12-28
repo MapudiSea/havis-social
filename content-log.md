@@ -42,3 +42,4 @@
 | 2026-12-25 | "Where's my parcel?" deliveries and claims, retailers that deliver | A late parcel gets a claim number, not a hold queue. | LinkedIn 6b2ddc273b7750b7ea62d7d2, Instagram 6b2ddc276a8dfd2bf79b0bb8, story 6b2ddc273b7750b7ea62d7d3 (drafts) |
 | 2026-12-25 (extra) | Merry Christmas greeting (static) | Merry Christmas | LinkedIn 6b2e2113b153ef714d12d16f, Instagram 6b2e21133b7750b7ea76603a, story 6b2e2113b153ef714d12d170 (drafts) |
 | 2026-12-26 | Who it's for: practices, payments (storyline video; Nadia, patient, and Thandeka, receptionist) | Patients settle accounts right in WhatsApp. | LinkedIn 6b2f2dd93b7750b7eacfd3d6, reel 6b2f2dd973b72b98a4efbab2, story 6b2f2dda20526577bb9b6bed (drafts) |
+| 2026-12-28 | Seven languages, retail chains | Seven languages. One WhatsApp number. Every customer served. | (pending) |
