@@ -43,3 +43,4 @@
 | 2026-12-25 (extra) | Merry Christmas greeting (static) | Merry Christmas | LinkedIn 6b2e2113b153ef714d12d16f, Instagram 6b2e21133b7750b7ea76603a, story 6b2e2113b153ef714d12d170 (drafts) |
 | 2026-12-26 | Who it's for: practices, payments (storyline video; Nadia, patient, and Thandeka, receptionist) | Patients settle accounts right in WhatsApp. | LinkedIn 6b2f2dd93b7750b7eacfd3d6, reel 6b2f2dd973b72b98a4efbab2, story 6b2f2dda20526577bb9b6bed (drafts) |
 | 2026-12-28 | Seven languages, retail chains | Seven languages. One WhatsApp number. Every customer served. | LinkedIn 6b31d0c4cd21efd262dc9d52, Instagram 6b31d0c5463a1e3678ae3cf9, story 6b31d0c6ff2c8162daac25c4 (drafts); Brevo campaign 11 |
+| 2026-12-29 | 30-day pilot, couriers (storyline video; Ruan, customer, and Palesa, depot manager) | Run a 30-day pilot on your WhatsApp. | pending |

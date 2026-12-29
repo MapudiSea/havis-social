@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-29",
+  "slug": "pilot-courier-storyline",
+  "business": "Swiftline Couriers",
+  "characters": {
+    "ruan": {"skin": "light", "hair": "#6b4a2b", "hair_style": "short", "shirt": "#3d5a80"},
+    "palesa": {"skin": "deep", "hair": "#0e0907", "hair_style": "long", "shirt": "#c0392b"}
+  },
+  "scenes": [
+    {"type": "person", "character": "ruan", "setting": "home_night", "mood": "worried", "phone": true,
+     "kicker": "21:05 · After hours", "title": "Ruan's parcel is *a day late.*", "say": "\"Where is my parcel now?\"", "duration": 4.6},
+    {"type": "chat", "kicker": "21:06 · He asks on WhatsApp", "title": "Tracked. *Claim logged.*", "duration": 5.8,
+     "messages": [
+       {"side": "in", "text": "Hi. Where is waybill SWL-208814? It was due yesterday.", "time": "21:06"},
+       {"side": "out", "text": "Hi Ruan. It's at the depot. I've logged the late delivery for you.", "time": "21:06",
+        "card": {"title": "Waybill SWL-208814", "lines": ["Status: at depot", "Claim CLM-7742 · Late delivery"], "button": "Track shipment"}},
+       {"side": "in", "text": "Great, dankie!", "time": "21:07"},
+       {"side": "out", "text": "Anytime. Send your waybill here for an update.", "time": "21:07"}]},
+    {"type": "person", "character": "ruan", "setting": "home_night", "mood": "happy", "phone": true,
+     "kicker": "21:07 · Claim number in hand", "title": "Answered. *No hold queue.*", "say": "\"Sorted, with a claim number.\"", "duration": 2.8},
+    {"type": "person", "character": "palesa", "setting": "office_day", "mood": "calm",
+     "kicker": "07:30 · Day 9 of the pilot", "title": "Palesa opens *the late list.*", "say": "\"Today's late deliveries, already listed.\"", "duration": 3.6},
+    {"type": "end", "kicker": "Nexus for couriers and logistics teams", "headline": "Run a *30-day pilot* on your WhatsApp.", "duration": 2.9}
+  ]
+}
