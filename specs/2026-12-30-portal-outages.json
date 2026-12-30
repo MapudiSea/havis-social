@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "slug": "portal-outages",
+  "kicker": "Nexus · The business portal for ISPs",
+  "headline": "Log the outage once. *Nexus tells every customer.*",
+  "body": "Your team logs outages, updates FAQs and manages tickets in the Nexus portal, and Nexus gives every customer who asks on WhatsApp the same answer.",
+  "chips": [
+    "Log outages once",
+    "Update FAQs yourself",
+    "Tickets in one place",
+    "No IT staff needed"
+  ],
+  "chat": {
+    "name": "Sable Fibre Support",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {"side": "in", "text": "Hi, my fibre has been down since 18:00. Is there a problem in my area?", "time": "19:02"},
+      {"side": "out", "text": "Hi Zanele. Yes, there is a known outage in your area and our team is on it.", "time": "19:02",
+       "card": {"title": "Outage OUT-20931", "lines": ["Sable Ridge · Logged 18:20", "Fibre link down · Crew on site"]}},
+      {"side": "in", "text": "Ke a leboha. Please let me know.", "time": "19:03"},
+      {"side": "out", "text": "Good news, Zanele. The outage is resolved. Is your connection working again?", "time": "21:47"}
+    ]
+  },
+  "story_skip": 1
+}
