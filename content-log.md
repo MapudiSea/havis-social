@@ -45,3 +45,4 @@
 | 2026-12-28 | Seven languages, retail chains | Seven languages. One WhatsApp number. Every customer served. | LinkedIn 6b31d0c4cd21efd262dc9d52, Instagram 6b31d0c5463a1e3678ae3cf9, story 6b31d0c6ff2c8162daac25c4 (drafts); Brevo campaign 11 |
 | 2026-12-29 | 30-day pilot, couriers (storyline video; Ruan, customer, and Palesa, depot manager) | Run a 30-day pilot on your WhatsApp. | LinkedIn 6b3322a328d8733306db239a, reel 6b3322a3f01cea63a0cbbd96, story 6b3322a413c76ae062142209 (drafts) |
 | 2026-12-30 | The business portal, ISPs (outages) | Log the outage once. Nexus tells every customer. | LinkedIn 6b3473a8929979eff791eb8d, Instagram 6b3473a9131484acae4b810d, story 6b3473a9929979eff791eb8f (drafts) |
+| 2026-12-31 | Lower costs and faster cash flow, schools (storyline video; Tumelo, parent, and Charlene, school office administrator) | Faster cash flow for your school. | (pending) |

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "slug": "cashflow-school-storyline",
+  "business": "Acacia Ridge Primary Accounts",
+  "characters": {
+    "tumelo": {"skin": "medium", "hair": "#1a110c", "hair_style": "short", "shirt": "#5b8c3a"},
+    "charlene": {"skin": "light", "hair": "#3b2416", "hair_style": "bun", "shirt": "#7b4fa0"}
+  },
+  "scenes": [
+    {"type": "person", "character": "tumelo", "setting": "home_night", "mood": "worried", "phone": true,
+     "kicker": "21:40 · After hours", "title": "Tumelo can't recall *if fees are paid.*", "say": "\"Did we already pay the fees?\"", "duration": 4.6},
+    {"type": "chat", "kicker": "21:41 · He asks on WhatsApp", "title": "Checked. *Paid in the chat.*", "duration": 5.8,
+     "messages": [
+       {"side": "in", "text": "Hi. Are my son's Term 1 school fees paid yet?", "time": "21:41"},
+       {"side": "out", "text": "Hi Tumelo. Not yet. Here is the invoice with a secure payment link.", "time": "21:41",
+        "card": {"title": "Invoice INV-40926", "lines": ["Term 1 school fees", "Status: outstanding"], "button": "Pay securely with Paystack"}},
+       {"side": "in", "text": "Done. Ke a leboha!", "time": "21:43"},
+       {"side": "out", "text": "Paid. Invoice updated and your receipt is sent.", "time": "21:43"}]},
+    {"type": "person", "character": "tumelo", "setting": "home_night", "mood": "happy", "phone": true,
+     "kicker": "21:43 · Receipt in hand", "title": "Paid tonight. *Receipt in WhatsApp.*", "say": "\"Sorted before bed.\"", "duration": 2.8},
+    {"type": "person", "character": "charlene", "setting": "office_day", "mood": "calm",
+     "kicker": "07:45 · School office", "title": "Charlene starts with *invoices updated.*", "say": "\"No reminder calls to make today.\"", "duration": 3.6},
+    {"type": "end", "kicker": "Nexus for schools and fee-paying families", "headline": "*Faster cash flow* for your school.", "duration": 2.9}
+  ]
+}
