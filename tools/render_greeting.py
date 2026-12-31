@@ -1,7 +1,9 @@
 """Render a classy Havis seasonal greeting card (no chat, no product pitch).
 
 Usage: python3 tools/render_greeting.py spec.json
-Spec: {"date","slug","kicker","title","message","sign"}
+Spec: {"date","slug","kicker","title","message","sign","style"}
+  style: "christmas" (default, hanging baubles) or "plain" (no ornaments: for public holidays such as
+  Freedom Day, Youth Day, Women's Day, Heritage Day, Day of Reconciliation, Good Friday)
 Writes posts/<date>-<slug>-square.jpg (1080x1080), -landscape.jpg (1200x627), -story.jpg (1080x1920).
 """
 import html, json, sys
@@ -33,7 +35,7 @@ def page(spec, w, h, kind):
         'story': [(12, 300, 80), (24, 200, 52), (76, 230, 58), (88, 340, 84)],
         'landscape': [(6, 170, 70), (15, 100, 48), (85, 120, 52), (94, 200, 74)],
     }[kind]
-    baubles = ''.join(bauble(x, l, r, u) for x, l, r in bbs)
+    baubles = ''.join(bauble(x, l, r, u) for x, l, r in bbs) if spec.get('style', 'christmas') == 'christmas' else ''
     # scattered snow / starlight dots (deterministic)
     import random
     rnd = random.Random(25)
@@ -42,6 +44,8 @@ def page(spec, w, h, kind):
         f'width:{(1+rnd.random()*3)*u:.1f}px;height:{(1+rnd.random()*3)*u:.1f}px;opacity:{0.15+rnd.random()*0.45:.2f}"></i>'
         for _ in range(90))
     big = {'square': 150, 'story': 170, 'landscape': 132}[kind]
+    if len(spec['title']) > 16:  # longer names like "Day of Reconciliation"
+        big = int(big * 0.72)
     msgw = {'square': 760, 'story': 820, 'landscape': 900}[kind]
     gap = {'square': 1, 'story': 1.5, 'landscape': 0.8}[kind]
     return f'''<!DOCTYPE html><html><head><style>
