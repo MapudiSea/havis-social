@@ -46,3 +46,4 @@
 | 2026-12-29 | 30-day pilot, couriers (storyline video; Ruan, customer, and Palesa, depot manager) | Run a 30-day pilot on your WhatsApp. | LinkedIn 6b3322a328d8733306db239a, reel 6b3322a3f01cea63a0cbbd96, story 6b3322a413c76ae062142209 (drafts) |
 | 2026-12-30 | The business portal, ISPs (outages) | Log the outage once. Nexus tells every customer. | LinkedIn 6b3473a8929979eff791eb8d, Instagram 6b3473a9131484acae4b810d, story 6b3473a9929979eff791eb8f (drafts) |
 | 2026-12-31 | Lower costs and faster cash flow, schools (storyline video; Tumelo, parent, and Charlene, school office administrator) | Faster cash flow for your school. | LinkedIn 6b35c55f1ce30ac4b7407129, reel 6b35c55f2d966fc1e3f5fba9, story 6b35c560897ea29066d8adec (drafts) |
+| 2026-12-31 (extra) | Happy New Year greeting, fireworks (static) | Happy New Year 2027 | LinkedIn 6b36951de2ea5b48366ba2ab, Instagram 6b36951d5ba8f6132395d374, story 6b36951dbb0f54f22dfff562 (drafts) |
