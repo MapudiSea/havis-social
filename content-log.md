@@ -47,4 +47,4 @@
 | 2026-12-30 | The business portal, ISPs (outages) | Log the outage once. Nexus tells every customer. | LinkedIn 6b3473a8929979eff791eb8d, Instagram 6b3473a9131484acae4b810d, story 6b3473a9929979eff791eb8f (drafts) |
 | 2026-12-31 | Lower costs and faster cash flow, schools (storyline video; Tumelo, parent, and Charlene, school office administrator) | Faster cash flow for your school. | LinkedIn 6b35c55f1ce30ac4b7407129, reel 6b35c55f2d966fc1e3f5fba9, story 6b35c560897ea29066d8adec (drafts) |
 | 2026-12-31 (extra) | Happy New Year greeting, fireworks (static) | Happy New Year 2027 | LinkedIn 6b36951de2ea5b48366ba2ab, Instagram 6b36951d5ba8f6132395d374, story 6b36951dbb0f54f22dfff562 (drafts) |
-| 2027-01-01 | 24/7 instant answers, gyms | New members message at midnight. Nexus answers. | (Buffer IDs pending) |
+| 2027-01-01 | 24/7 instant answers, gyms | New members message at midnight. Nexus answers. | LinkedIn 6b3716ae85d68a419cfc7116, Instagram 6b3716ae392b2fb2d37acb5f, story 6b3716ae392b2fb2d37acb60 (drafts) |
