@@ -1,0 +1,47 @@
+{
+  "date": "2027-01-01",
+  "slug": "gym-247",
+  "kicker": "Nexus · For gyms and fitness clubs",
+  "headline": "New members message at midnight. *Nexus answers.*",
+  "body": "Nexus answers your members and new joiners on your own WhatsApp number, 24/7, from your FAQs, and hands the chat to your team when a person is needed.",
+  "chips": [
+    "Answers 24/7",
+    "From your own FAQs",
+    "Seven SA languages",
+    "Handover to your team"
+  ],
+  "chat": {
+    "name": "Ridgecrest Fitness Club",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "in",
+        "text": "Hi, are you open on public holidays?",
+        "time": "23:48"
+      },
+      {
+        "side": "out",
+        "text": "Hi Lerato! Yes, the main floor is open 07:00 to 14:00 on public holidays.",
+        "time": "23:48"
+      },
+      {
+        "side": "in",
+        "text": "Great. Can someone help me join?",
+        "time": "23:50"
+      },
+      {
+        "side": "out",
+        "text": "Of course. Our membership team will reply here when the club opens.",
+        "time": "23:50",
+        "card": {
+          "title": "Request MEM-10482",
+          "lines": [
+            "New membership · Lerato",
+            "Handed to membership team"
+          ]
+        }
+      }
+    ]
+  },
+  "story_skip": 2
+}
