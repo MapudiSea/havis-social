@@ -1,0 +1,53 @@
+{
+  "date": "2027-01-02",
+  "slug": "collections-wholesale-3d-video",
+  "kicker": "Nexus · For wholesalers and trade suppliers",
+  "headline": "Automatic reminders. *Faster cash flow.*",
+  "body": "Nexus sends each customer with an unpaid invoice a WhatsApp reminder with a secure Paystack link, and stops the moment it is paid.",
+  "chips": [
+    "Automatic reminders",
+    "Paystack payment links",
+    "Receipts on WhatsApp",
+    "Every reminder logged"
+  ],
+  "chat": {
+    "name": "Karoo Trade Supplies",
+    "sub": "Nexus assistant · online",
+    "messages": [
+      {
+        "side": "out",
+        "text": "Morning Bongani, a friendly reminder that your invoice is due on Friday.",
+        "time": "07:30",
+        "card": {
+          "title": "Invoice INV-30877",
+          "lines": ["Trade account · Bongani", "Due Friday 8 Jan"],
+          "button": "Pay securely with Paystack"
+        }
+      },
+      {
+        "side": "in",
+        "text": "Thanks for the heads-up. Paying now.",
+        "time": "07:41"
+      },
+      {
+        "side": "out",
+        "text": "Payment received. Thank you, Bongani!",
+        "time": "07:43",
+        "card": {
+          "title": "Receipt for INV-30877",
+          "lines": ["Invoice updated · Paid", "Reminders stopped"]
+        }
+      }
+    ]
+  },
+  "scene": "warehouse",
+  "seed": 7,
+  "hook": {
+    "kicker": "07:30 · Tuesday",
+    "title": "Bongani's invoice is due *Friday.*"
+  },
+  "end": {
+    "kicker": "Nexus for wholesalers and trade suppliers",
+    "headline": "Automatic reminders. *Faster cash flow.*"
+  }
+}
