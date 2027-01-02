@@ -49,4 +49,4 @@
 | 2026-12-31 (extra) | Happy New Year greeting, fireworks (static) | Happy New Year 2027 | LinkedIn 6b36951de2ea5b48366ba2ab, Instagram 6b36951d5ba8f6132395d374, story 6b36951dbb0f54f22dfff562 (drafts) |
 | 2027-01-01 | 24/7 instant answers, gyms | New members message at midnight. Nexus answers. | LinkedIn 6b3716ae85d68a419cfc7116, Instagram 6b3716ae392b2fb2d37acb5f, story 6b3716ae392b2fb2d37acb60 (drafts) |
 | 2027-01-01 (3D sample) | 24/7 instant answers, gyms, realistic 3D static and 3D video (Joel asked for real-looking renders) | New members message at midnight. Nexus answers. | not in Buffer (sample for review) |
-| 2027-01-02 | Collections, wholesalers (3D video) | Automatic reminders. Faster cash flow. | pending |
+| 2027-01-02 | Collections, wholesalers (3D video) | Automatic reminders. Faster cash flow. | LinkedIn 6b3869c8392b2fb2d30c5d7b, reel 6b3869c985d68a419c8e3d43, story 6b3869c957624d7ef7194898 (drafts) |
